@@ -41,7 +41,7 @@ def load(source):
 
 
 def plain(text):
-    return re.sub(r"\s+", " ", text).strip().rstrip("…:").replace("’", "'").lower()
+    return re.sub(r"\s+", " ", text).strip().strip("…:›→+ ").replace("’", "'").lower()
 
 
 def show(source, rows, limit):
