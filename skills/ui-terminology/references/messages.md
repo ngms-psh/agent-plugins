@@ -47,7 +47,7 @@ Say what is missing, and offer the next step when there is one: "No Results", "N
 | Failed | Pop-up: Unable to Save, with Try Again and Cancel |
 | Some of it | 9 of 12 files uploaded. Try again with the other 3. |
 
-Use the same verb all the way. Leave "Saved" out when the user can see the result anyway.
+The button that was pressed keeps its own word, with a spinner beside it. "Saving…" is for a status line. Use the same verb all the way. Leave "Saved" out when the user can see the result anyway.
 
 ## Notifications
 

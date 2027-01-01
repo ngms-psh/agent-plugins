@@ -9,7 +9,17 @@ People spend most of their time in other systems, so they expect yours to work t
 
 **Place things by what the person is about to do, never by how the data is stored.** This is decided before anything is drawn.
 
-`ui-terminology` decides what things are called. Skills about colour, type and layout decide how it looks.
+## Together with other skills
+
+| Question | Skill |
+| --- | --- |
+| Where does it belong, and what do people expect it to do? | this one |
+| What is it called, and what does the message say? | `ui-terminology` |
+| How does it look and move, and can everybody use it? | The project's design skills, such as [`better-layout`, `better-colors`, `better-typography`, `better-ui`, `better-motion` and `better-accessibility`](https://github.com/jakubkrehel/skills) |
+
+Use this one first, because there is no point in polishing a thing in the wrong place. Then start the design skills that fit the change, before you show a picture.
+
+**When a design skill says something else, it wins**, unless the user has decided otherwise. The one known case is the grey Save button, see [references/behaviour.md](references/behaviour.md). Show the user any other conflict you find. Never settle it in silence.
 
 ## Steps
 

@@ -45,6 +45,8 @@ Turn on automatic updates once under `/plugin`, **Marketplaces**. Choose either 
 | [ui-conventions](skills/ui-conventions/SKILL.md) | Where things **are** and how they **behave**, from what people come to do and how known systems solve it. |
 | [decision-walkthrough](skills/decision-walkthrough/SKILL.md) | How the agent **asks** you: one decision at a time, every option spelled out, always a recommendation. |
 
+They work beside the [Better skills](https://github.com/jakubkrehel/skills) for colour, type, layout, motion and accessibility, which win in a conflict. The exception is `better-writing`: use `ui-terminology` instead of it, not both.
+
 They start by themselves when the task calls for them. Name one to be sure: "Use ui-conventions on the settings page."
 
 `ui-terminology` needs `python3` and `curl`. The first time, it downloads 8 MB of texts to `~/.cache/ui-terminology`. Nothing you look up leaves your computer.

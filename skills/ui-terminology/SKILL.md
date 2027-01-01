@@ -7,7 +7,7 @@ description: Gives every text in a user interface the words that Apple, Google a
 
 People have learned the words of a UI from their phone and computer. A label they have not met before looks like a different function, and it shows that the text was made up. **Different is wrong, even when the meaning is right.** So look every label up, and choose the ordinary one.
 
-`ui-conventions` decides where a thing goes and how it behaves. This skill decides what it is called.
+`ui-conventions` decides where a thing goes and how it behaves. This skill decides what it is called. It writes the whole messages too, so it takes the place of `better-writing` where a project uses the other Better skills. When `better-interface` asks for the review of the writing, use this skill for it.
 
 ## Steps
 
@@ -51,6 +51,9 @@ Paths to `scripts/` and `references/` are in this skill's own folder.
 - **A setting is a noun**, and its value says the rest: "Auto-Lock", "5 minutes". Name a switch by what it does when it is on, never "Don't ...".
 - **The switch for a whole page** is called "Use" and the name: "Use Bluetooth".
 - **One way to use capitals** for each kind of element. Apple writes buttons in English with Title Case, Google and Microsoft with Sentence case. Danish always has Sentence case.
+- **An icon without text** has a name for screen readers that says what it does: "Delete", not "Trash icon".
+- **A link says where it goes**: "Read the billing guide", not "Click here".
+- **A placeholder is an example** of what to type, such as "name@example.com". It never takes the place of the label.
 - **No internal words**: no field names, class names, error codes or names of your own modules.
 
 ## The first time in a project

@@ -14,10 +14,10 @@
 
 - Use **Save** when several fields belong together or a half-finished value does harm: an address, a login, a connection. Use **no button** when each choice stands alone: a switch, a volume, a theme. Do not mix the two in one group.
 - Save is grey until every required field is valid **and** something differs from what is saved. It turns grey again after saving, and when the change is undone by hand.
-- While it saves, the button is locked and says "Saving…". A second press must not send twice.
+- This is a choice. `better-accessibility` keeps Save active and shows the errors when it is pressed. A grey button cannot explain itself, so where Save is grey, the page must show what is missing: required fields are marked, and a field with a wrong value says so when the person leaves it. Where the user or the project wants an active Save, follow `better-accessibility` all the way.
+- While it saves, the button keeps its word and shows a spinner beside it. A second press must not send twice.
 - When it fails, the fields keep what was typed, and a pop-up says so. See "Errors".
-- Mark the few: when most fields are required, mark the optional ones, and the other way round.
-- Check a field when the person leaves it, not at each key press. Once it is marked wrong, clear the mark as soon as it is right.
+- Never check a field at each key press. Once it is marked wrong, clear the mark as soon as it is right.
 - Leaving with unsaved changes asks: "Discard changes?"
 
 ## Errors
@@ -72,4 +72,4 @@ This is what the systems do: [Apple](https://developer.apple.com/design/human-in
 
 ## Touch
 
-- At least 44 by 44 points for everything that can be tapped ([Apple](https://developer.apple.com/design/human-interface-guidelines/accessibility)).
+- Aim for 44 by 44 points for everything that can be tapped ([Apple](https://developer.apple.com/design/human-interface-guidelines/accessibility)).
