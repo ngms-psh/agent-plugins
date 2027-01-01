@@ -1,0 +1,81 @@
+---
+name: ui-conventions
+description: Decides where things belong in a user interface and how they behave, from what the person is trying to do and how well-known systems solve it. Use before designing or changing a menu, navigation, settings page, form or screen, when something new needs a place, and when people cannot find something or a page has grown messy.
+---
+
+# UI conventions
+
+People spend most of their time in other systems, so they expect yours to work the same way ([Jakob's Law](https://lawsofux.com/jakobs-law/)). They look for a thing where they would look on their phone. They do not know your data model, and they should not have to.
+
+**Place things by what the person is about to do, never by how the data is stored.** This is decided before anything is drawn.
+
+`ui-terminology` decides what things are called. Skills about colour, type and layout decide how it looks.
+
+## Steps
+
+### 1. What is the system for?
+
+Write two sentences: who it is for, and what it does for them. This is the **foundation**. It comes first in the UI and is never one row among others.
+
+*Example: a system is built to help one person who never signs in. In the data model that person is a user like the rest. To everybody who opens the settings, that person is the reason the system exists, so they stand at the top of Settings, as your own name does on a phone, and not in the list of users.*
+
+### 2. What do people come to do?
+
+List the tasks as the person would say them, with how often and how much depends on it:
+
+| I want to ... | How often | If it goes wrong |
+| --- | --- | --- |
+| see if it is running | every day | serious |
+| change the phone number | once a year | serious |
+
+Ask the user when you do not know the tasks. Do not derive them from the tables or the API.
+
+### 3. Where do known systems put it?
+
+For each task, find two or three systems the person already uses that have the same task, and write down where it is there: the path, and what it stands next to. Use the phone's own Settings first, then well-known apps of the same kind. Look it up in their help pages or documentation. Say so when you rely on memory.
+
+[references/placement.md](references/placement.md) has common things and their usual place.
+
+### 4. Make the structure as plain text
+
+Write the menu as an indented list with names only, before any design:
+
+- Each thing has **one home**. Needed in two places? One page with two ways in, never two copies.
+- Group by task, and name a group by what is in it. A group called "General", "Other" or "Advanced" comes last and only when something truly fits nowhere else.
+- Order by importance and frequency, not by alphabet or by the order it was built.
+- What belongs to one task stays with that task. Settings hold what applies to everything and is changed rarely.
+- 5 to 7 groups at the top and about 10 rows on a page is plenty. More than 15 rows need a subpage.
+- Everything on a page about one thing concerns that thing.
+
+### 5. Test the structure
+
+Take the tasks from step 2 and find each one in the plain list, using the names alone. Write the tasks **without the words in the menu**: "You have a new phone number", not "Change phone number".
+
+A fresh agent that has not seen the reasoning can do a rough test: give it only the list and the tasks, and ask where it would look first. It is not a person. Say that it was a rough test, and recommend two or three real people when much depends on it.
+
+Done when every task is found at the first try, or the exception is explained to the user.
+
+### 6. Show it
+
+Show "Now" beside "Proposal", in one and the same state. For each thing that moves, say in one line which known system has it there. Defend only what **differs** from known systems: a departure needs a reason the person would agree with.
+
+Keep to small changes, unless the user asked for a fresh start.
+
+## Behaviour people expect
+
+Follow [references/behaviour.md](references/behaviour.md) for forms, switches, saving, passwords and deleting. In short:
+
+- **Save** is grey until every required field is valid and something has changed. Then it is clearly active.
+- **A switch** works at once and has no Save.
+- **A main switch that is off** makes everything under it grey.
+- **A saved password** shows as dots, never as an empty field.
+- **Nothing typed is lost** when saving fails.
+
+## Signs that it grew instead of being designed
+
+- The menu has the same names as the tables or the modules.
+- The same thing can be changed in two places.
+- A page repeats in one box what another box says.
+- The most important thing on the page is not at the top.
+- A group has one row, or a name that could hold anything.
+- Something rarely used takes the most space.

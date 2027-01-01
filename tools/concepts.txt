@@ -1,0 +1,213 @@
+# meaning | word | avoid
+[Change something]
+Open something to change it|Edit|Modify, Amend, Adjust details, Customize details
+Keep what was changed|Save|Save changes, Apply changes, Persist
+Leave without keeping changes|Cancel|Abort, Never mind, Go back without saving
+Throw away what was typed|Discard|Drop changes, Abandon
+Finish and close|Done|Finish up, I'm done
+Make a new thing|Add|Create new entry, Register new
+Make a document or an account|Create|Establish, Generate new
+Make a copy of it here|Duplicate|Clone, Replicate
+Copy to the clipboard|Copy|Copy to clipboard now
+Insert what was copied|Paste|Insert clipboard
+Give it another name|Rename|Change name of, Relabel
+Put it somewhere else|Move|Relocate, Transfer to
+Take back the last step|Undo|Revert last action, Roll back
+Do the step again|Redo|Reapply
+Go back to how it was from the start|Reset|Restore to original configuration
+Get back something deleted or backed up|Restore|Bring back, Recover item, Undelete
+Put another in its place|Replace|Swap out, Substitute
+Choose one of several|Select|Pick one, Make a selection
+Choose everything|Select All|Mark everything
+Remove a selection|Clear|Empty out, Wipe selection
+[Remove something]
+Destroy it|Delete|Erase permanently, Destroy, Purge, Trash it
+Take it out of here, it still exists|Remove|Detach, Take away, Unlist
+Delete everything on a device|Erase|Wipe, Purge all
+Place for deleted things|Recently Deleted|Deleted files, Recycle storage, Removed items
+Put away without deleting|Archive|Move to storage
+Take it off this device|Uninstall|Remove installation
+[On, off and state]
+Start a function|Turn On|Enable functionality, Switch on, Activate now
+Stop a function|Turn Off|Disable functionality, Switch off, Deactivate now
+State: it is running|On|Enabled state, Currently active
+State: it is not running|Off|Inactive state, Currently disabled
+The system picks|Automatic|Auto-managed, System-determined
+Nothing chosen|None|No selection made, N/A
+No value yet|Not Set|Unconfigured, Empty value
+Works, has contact|Connected|Connection established, Link active
+No contact|Not Connected|Disconnected state, No link
+No network|Offline|Network unavailable state
+Trying to get contact|Connecting…|Establishing connection
+Fetching content|Loading…|Fetching data, Please hold on
+Keeping it now|Saving…|Persisting changes
+Looking for something|Searching…|Scanning for results
+Waiting for its turn|Waiting…|Queued state, Pending processing
+Cannot be used now|Unavailable|Not operational, Out of service
+Something went wrong|Error|Malfunction, Issue detected
+It is finished|Completed|Successfully finished
+Nothing to show|No Results|Nothing matched, Zero hits
+Changed just now|Just now|Moments ago
+Default choice|Default|Standard preset
+Recommended choice|Recommended|Our suggestion, Best choice for you
+Needed|Required|Mandatory field
+Not needed|Optional|Non-mandatory
+[Answer a question]
+Accept and go on|Continue|Proceed, Move forward
+Go to the next step|Next|Advance, Onwards
+Go to the step before|Back|Return to previous
+Close a message|OK|Got it!, Understood, Acknowledge
+Close a window|Close|Dismiss window, Exit view
+Yes to access|Allow|Grant access, Permit
+No to access|Don't Allow|Deny access, Refuse permission
+Yes to terms|Agree|I accept everything
+No to terms or an invitation|Decline|Reject offer
+Yes to an invitation|Accept|Approve invite
+Later|Not Now|Maybe later, Remind me another time, No thanks
+Pass over a step|Skip|Bypass, Jump over
+Do it again after a failure|Try Again|Retry operation, Attempt again, Re-run
+Say that it is right|Confirm|Validate choice, Affirm
+Start it|Start|Initiate, Launch process, Kick off
+Stop it|Stop|Terminate, Halt, Cease
+Begin using something|Get Started|Begin your journey, Dive in, Let's go
+Send a form|Submit|Dispatch, Send in form
+[Find and look]
+Look for something|Search|Find anything, Lookup
+Show only some|Filter|Narrow down, Refine results
+Put in order|Sort By|Ordering, Arrange according to
+See it all|Show All|Display everything, View complete list
+See more|Show More|Expand further, Reveal more
+See less|Show Less|Collapse content
+More about it|Details|In-depth information, Specifics
+Facts about it|Info|Information panel
+Explain more|Learn More|Discover more, Read all about it
+More choices|More|Additional actions, Extra options
+Choices|Options|Possibilities, Preferences panel
+See it before|Preview|Sneak peek
+Open it|Open|Launch item
+Fetch the newest|Refresh|Reload data, Resync view
+What happened before|History|Activity chronicle, Past events
+Used lately|Recents|Recently accessed items
+Marked as liked|Favorites|Starred collection, Preferred items
+Get help|Help|Assistance, Support hub
+[Files and sharing]
+Get it to this device|Download|Fetch file, Retrieve
+Send it from this device|Upload|Transfer file, Push file
+Send it to somebody|Share|Distribute, Spread
+Send a message|Send|Dispatch, Transmit
+Answer a message|Reply|Respond to message
+Send it on|Forward|Pass along
+On paper|Print|Produce hard copy
+Bring in from another place|Import|Ingest, Pull in data
+Take out to another place|Export|Extract data
+Attach a file|Attach|Affix file
+Copy kept for safety|Backup|Safety copy, Snapshot archive
+Make that copy now|Back Up Now|Run backup process
+Keep the same everywhere|Sync|Harmonize data, Synchronization process
+Room for data|Storage|Data capacity, Disk repository
+A place for files|Folder|Collection bin
+Files|Files|Documents repository, File management
+Pictures|Photos|Image gallery assets
+[Account and sign-in]
+Get into the account|Sign In|Authenticate, Log on to your account
+Leave the account|Sign Out|Terminate session, Log off
+Make an account|Create Account|Register profile, Sign up today
+The account|Account|User profile entity
+What the person is called|Name|Full designation
+Secret word|Password|Secret phrase, Access credential
+Secret number|Passcode|Numeric secret, PIN credential
+Code sent to the person|Verification Code|One-time secret, Authentication digits
+Could not remember it|Forgot Password?|Lost your credentials?
+Change it|Change Password|Update credentials, Modify password
+Name used to sign in|User Name|Login identity
+Mail address|Email|Electronic mail address, E-mail contact
+Phone number|Phone Number|Telephonic contact
+Where somebody lives|Address|Physical location details
+Prove who you are|Verify|Validate identity
+What somebody may do|Permissions|Access entitlements, Authorization levels
+Who may use it|Users|Accounts population, People with access
+Runs the system|Administrator|Superuser, Master account
+Ask somebody to join|Invite|Extend an invitation
+Group of people|Group|Cohort, People collection
+People one knows|Contacts|Address entries, People directory
+[Settings]
+Where things are set up|Settings|Preferences hub, Configuration
+Setting that fits nowhere else|General|Miscellaneous, Various, Other settings
+Seldom needed settings|Advanced|Expert mode, Power user options
+Facts about the system|About|System information overview
+Words and region|Language & Region|Localization preferences
+Language|Language|Locale, Linguistic setting
+Light, dark, size|Appearance|Look and feel, Visual theme settings
+Dark colors|Dark Mode|Night appearance
+Messages that pop up|Notifications|Alerts center, Push messaging
+Sounds|Sounds|Audio cues, Sound preferences
+How loud|Volume|Loudness level, Audio intensity
+Silence|Mute|Silence audio
+Undo silence|Unmute|Restore audio
+Who sees what|Privacy|Data visibility
+Protection|Security|Protection center
+Keep out|Block|Ban, Deny list
+Let in again|Unblock|Remove from deny list
+Connection settings|Network|Connectivity layer
+Wireless network|Wi-Fi|Wireless internet
+Wireless devices|Bluetooth|Wireless accessories link
+Network over phone|Cellular|Mobile broadband connectivity
+Things connected to it|Devices|Hardware endpoints, Registered units
+Use the microphone|Microphone|Audio input device
+Use the camera|Camera|Visual capture device
+Where it is|Location|Geographic position
+Newer version|Software Update|System upgrade, Patch management
+Get the newer version|Update|Upgrade now, Patch
+Put it on the device|Install|Deploy to device
+Turn off and on|Restart|Reboot system, Power cycle
+Turn the device off|Shut Down|Power down, Terminate system
+Prepare for use|Set Up|Configure, Initialize, Provision
+Change how it works|Customize|Tailor, Personalize experience
+Help for sight, hearing, touch|Accessibility|Ease of access features
+Energy|Battery|Power reserves
+Pay regularly|Subscription|Recurring plan
+What it costs|Price|Cost amount
+Money to pay with|Payment Method|Payment instrument
+[Time]
+Day|Date|Calendar day value
+Hour and minute|Time|Time value, Clock time
+Begins|Starts|Commencement
+Ends|Ends|Termination time
+How long|Duration|Time span
+How often it comes back|Repeat|Recurrence pattern
+Never|Never|At no time
+Every day|Every Day|On a daily basis
+This day|Today|Current day
+The day before|Yesterday|The day prior
+The day after|Tomorrow|Following day
+Something to remember|Reminder|Memory nudge
+Plan for time|Schedule|Time plan configuration
+Wake up or warn|Alarm|Alert time
+[Sound, video and calls]
+Start playing|Play|Begin playback
+Stop for a while|Pause|Suspend playback
+Go on|Resume|Continue playback
+Catch sound or video|Record|Capture audio
+Ring somebody|Call|Initiate call, Dial contact
+Finish the call|End Call|Terminate call, Hang up now
+Take the call|Answer|Pick up call
+Calls that were not taken|Missed Calls|Unanswered calls log
+Message left by voice|Voicemail|Voice recording inbox
+Put aside|Hold|Park call
+Where the sound comes out|Speaker|Audio output device
+Texts on video|Subtitles|On-screen text
+[Everyday nouns]
+Written thing|Message|Communication item
+Written for oneself|Notes|Memo entries, Annotations
+Words about it|Description|Explanatory text
+Its heading|Title|Headline label
+What kind|Type|Classification, Kind of entity
+Its condition|Status|Current condition, State overview
+How many|Count|Quantity total
+Words to find it by|Tags|Label metadata
+A set of rows|List|Enumeration
+Calendar|Calendar|Date planner
+The start page|Home|Main dashboard area, Landing view
+Overview of state|Overview|Bird's-eye view, At a glance
+Record of events|Log|Event journal
+Shared line|Link|Hyperlink reference

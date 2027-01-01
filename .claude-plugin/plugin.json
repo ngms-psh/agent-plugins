@@ -1,0 +1,6 @@
+{
+  "name": "ngms-skills",
+  "description": "UI text looked up at Apple, Google and Microsoft, placement and behaviour that people know, and decisions taken one at a time",
+  "author": { "name": "ngms-psh" },
+  "repository": "https://github.com/ngms-psh/agent-plugins"
+}

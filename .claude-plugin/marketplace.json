@@ -1,0 +1,12 @@
+{
+  "name": "ngms-psh",
+  "owner": { "name": "ngms-psh" },
+  "metadata": { "description": "Skills for user interfaces and for working with AI agents" },
+  "plugins": [
+    {
+      "name": "ngms-skills",
+      "source": "./",
+      "description": "ui-terminology, ui-conventions and decision-walkthrough"
+    }
+  ]
+}
