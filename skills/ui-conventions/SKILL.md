@@ -107,6 +107,8 @@ Do this for every page you build **or change, also when the change is small**, s
 - **A strange word can be a sign that the control should not be there.** Ask whether it is needed before you give it a better name.
 - Every control left belongs to the task of the page.
 
+**Then use the page, do not only look at it.** Do the whole task by tapping and typing, on the smallest phone and with as many entries as there can be in real life, such as 200 accounts and not the 3 in the test data. Take a picture after each tap: of the open list, with the keyboard up, while it loads, with no matches, after an error. A picture of the page at rest does not show what happens when somebody taps. If a tap reloads the page, moves what one was looking at, or gives a long list to scroll through, fix it before the user sees it.
+
 ### 8. Show it
 
 **"It stays where it is" is a valid result.** A move needs evidence that people look elsewhere: a failed task in step 6, a known system that has it there, or the user's own words. That another group also sounds right is not evidence.
@@ -121,7 +123,7 @@ Keep to small changes, unless the user asked for a fresh start.
 
 ## Behaviour people expect
 
-Follow [references/behaviour.md](references/behaviour.md) for the way back, forms, errors, switches, saving, passwords and deleting. In short:
+Follow [references/behaviour.md](references/behaviour.md) for the way back, forms, errors, choosing from a list, switches, saving, passwords and deleting. In short:
 
 - **One way back**, at the top left, and never another one among the page's buttons.
 - **Save** is grey until every required field is valid and something has changed. Then it is clearly active.
@@ -129,6 +131,7 @@ Follow [references/behaviour.md](references/behaviour.md) for the way back, form
 - **A main switch that is off** makes everything under it grey.
 - **A saved password** shows as dots, never as an empty field.
 - **Nothing typed is lost** when saving fails.
+- **Choosing from a list that can grow** is a field one types in, with the matches under it. Never a long list on the page.
 
 ## Signs that it grew instead of being designed
 

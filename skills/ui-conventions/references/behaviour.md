@@ -64,6 +64,31 @@ This is what the systems do: [Apple](https://developer.apple.com/design/human-in
 - What can be taken back happens at once and offers Undo, or goes to Recently Deleted.
 - What cannot be taken back asks first, with the verb on the button: "Delete", not "Yes".
 
+## Choosing from a list
+
+Count what the list can **grow to**, not what is in it today:
+
+| Entries | Use |
+| --- | --- |
+| 2 to 4 | All shown, as radio buttons or a segmented control |
+| 5 to about 10, and the number is fixed | A plain dropdown, the system's own |
+| More than about 10, or the list grows: accounts, users, contacts, shops, countries | A **combobox**: a field to type in, with the matches right under it |
+
+The limits are rules of thumb: [Microsoft](https://learn.microsoft.com/en-us/windows/apps/develop/ui/controls/combo-box) uses radio buttons under five, [Baymard](https://baymard.com/blog/drop-down-usability) finds dropdowns poor above ten, and the [National Cancer Institute](https://designsystem.cancer.gov/components/combo-box) uses a combobox above fifteen. [Apple](https://developer.apple.com/design/human-interface-guidelines/pickers) says not to switch views to choose, and to show the choices beside the field. For a very large set Apple suggests a list on its own: then it must have a search field at the top, and never stand open in the middle of a form.
+
+How a combobox works, after the [ARIA pattern](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/):
+
+- **The field stands where the choice belongs.** Tapping it opens the matches under it. The page does not reload, move to another page or lose what was typed elsewhere.
+- **Never pour the whole list into the page.** The matches lie on top of the page in a box with its own scroll, a handful visible at a time.
+- It filters while one types, and finds any part of the name, and of the e-mail address or whatever else people know the entry by. Each match shows what tells two alike apart, such as name and address.
+- A tap picks it: the box closes, and the field shows the choice. It can be changed or cleared in the same field.
+- Down and Up move through the matches, Enter picks, Escape closes. The focus stays in the field.
+- It says when it is fetching, when nothing matches, and when fetching failed. A long list is searched at the source, not fetched whole.
+- Text that matches nothing is not a choice, unless new values are allowed.
+- On a phone the matches must be visible above the keyboard.
+
+Use a well-used component before you write one. This one is hard to get right.
+
 ## Lists
 
 - The row shows the name and the one thing one compares by. The rest is one tap in.
