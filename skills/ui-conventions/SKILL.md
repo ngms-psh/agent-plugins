@@ -63,6 +63,11 @@ For each task, find two or three systems the person already uses that have the s
 
 [references/placement.md](references/placement.md) has common things and their usual place.
 
+**Before the first drawing, show the user real examples:** two to four pictures of the same kind of page or field in known systems, and the well-used component for it, such as the one in Apple's, Google's or Microsoft's design system. Give each a link, and one line on what you would take from it. Look at which kind of component they chose, not only where it stands: a table, a list, a stepper, a number field with its unit. Draw your own after that, built on what the examples share.
+
+- Three variants you made up are not a comparison. They only show what you could think of.
+- When you cannot get a picture, give the link, say what the page shows, and say that you have not seen it.
+
 ### 5. Make the structure as plain text
 
 Write the menu as an indented list with names only, before any design:
@@ -105,7 +110,7 @@ Do this for every page you build **or change, also when the change is small**, s
 
 **"It stays where it is" is a valid result.** A move needs evidence that people look elsewhere: a failed task in step 6, a known system that has it there, or the user's own words. That another group also sounds right is not evidence.
 
-With every picture or proposal, write one line for each thing that is new or moved: what it affects, why it stands there, and what happens to the page when ten more come. If you cannot write that line, you skipped step 3 or 5, so go back before you show anything.
+With every picture or proposal, write one line for each thing that is new or moved: what it affects, why it stands there, and what happens to the page when ten more come. Name the example it builds on. If you cannot write that line, you skipped step 3, 4 or 5, so go back before you show anything.
 
 Show "Now" beside "Proposal", in one and the same state. For each thing that moves, say in one line which known system has it there. Defend only what **differs** from known systems: a departure needs a reason the person would agree with.
 
