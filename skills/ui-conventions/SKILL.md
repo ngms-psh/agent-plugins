@@ -48,6 +48,8 @@ Write the menu as an indented list with names only, before any design:
 - What belongs to one task stays with that task. Settings hold what applies to everything and is changed rarely.
 - 5 to 7 groups at the top and about 10 rows on a page is plenty. More than 15 rows need a subpage.
 - Everything on a page about one thing concerns that thing.
+- **A row that opens a page does not also have that page's fields further down.** The password for Wi-Fi is found behind "Wi-Fi", not under the whole list.
+- **A page of settings holds only settings.** Errors and other messages are shown as [references/behaviour.md](references/behaviour.md) says under "Errors".
 - **A row explains itself.** Somebody who sees it for the first time knows what it is and why it is there. A lone name or number needs a label, or it is in the wrong place. A phone number for alerts belongs under "Notifications", not under the person who has it.
 
 ### 5. Test the structure

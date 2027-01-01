@@ -13,7 +13,8 @@ Say what did not happen, then what to do. Nothing else.
 | A field is wrong | Use at least 8 characters. | Invalid input. |
 | Something must come first | Add a payment method to publish. | You are not allowed to publish. |
 
-- Put it at the field or the button that it is about.
+- An error about a field stands under that field. When something the person asked for fails, it is a pop-up: the title says what failed, such as "Unable to Save" (Danish: "Kan ikke gemme"), and the buttons are "Try Again" and "Cancel". Then leave "Try again." out of the text.
+- It never stands as a loose line among settings.
 - State a cause only when the code knows it. An invented cause sends people the wrong way.
 - Say "try again" only when a new try can help. Otherwise name what will.
 - No apology, no "oops", no exclamation mark and no "successfully". "Please" is not needed.
@@ -43,7 +44,7 @@ Say what is missing, and offer the next step when there is one: "No Results", "N
 | --- | --- |
 | Working | Saving… |
 | Done | Saved |
-| Failed | Couldn't save. Try again. |
+| Failed | Pop-up: Unable to Save, with Try Again and Cancel |
 | Some of it | 9 of 12 files uploaded. Try again with the other 3. |
 
 Use the same verb all the way. Leave "Saved" out when the user can see the result anyway.

@@ -5,10 +5,27 @@
 - Use **Save** when several fields belong together or a half-finished value does harm: an address, a login, a connection. Use **no button** when each choice stands alone: a switch, a volume, a theme. Do not mix the two in one group.
 - Save is grey until every required field is valid **and** something differs from what is saved. It turns grey again after saving, and when the change is undone by hand.
 - While it saves, the button is locked and says "Saving…". A second press must not send twice.
-- When it fails, the fields keep what was typed, and the message stands at the button.
+- When it fails, the fields keep what was typed, and a pop-up says so. See "Errors".
 - Mark the few: when most fields are required, mark the optional ones, and the other way round.
 - Check a field when the person leaves it, not at each key press. Once it is marked wrong, clear the mark as soon as it is right.
 - Leaving with unsaved changes asks: "Discard changes?"
+
+## Errors
+
+Where an error is shown depends on what it is about. It never stands as a line between settings, because it is not a setting, and nobody can tell what it belongs to.
+
+| What happened | Show it |
+| --- | --- |
+| What was typed in a field is wrong | Under that field, and mark the field |
+| Something the person just asked for failed, such as Save | In a pop-up over the page, with "Try Again" and "Cancel" |
+| Something is wrong as long as it lasts, such as no connection | As one line at the top of the page, gone by itself when it is over |
+| One item in a list failed | On that item's row |
+
+- Use a pop-up only when the person must know now or choose. It interrupts, so never use one for good news or for what they did not ask for.
+- After the pop-up, the page is as it was, with everything typed still there and Save active.
+- "OK" is the button only when there is nothing to choose.
+
+This is what the systems do: [Apple](https://developer.apple.com/design/human-interface-guidelines/alerts) uses alerts for a problem with something to do about it, [Google](https://m1.material.io/patterns/errors.html) for an error that blocks what one is doing, and [Microsoft](https://learn.microsoft.com/en-us/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs) shows errors about a field on the page and not in a dialog.
 
 ## Switches
 
