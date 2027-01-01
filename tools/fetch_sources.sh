@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Fetch the newest texts of all three sources and rebuild data/ and the word list.
-# Needs curl, unzip, awk and python3, about 8 GB of free disk and 10 minutes.
+# Needs curl, unzip, awk and python3, about 8 GB of free disk and 2 to 5 minutes.
 set -euo pipefail
 here=$(cd "$(dirname "$0")/.." && pwd)
 work=$(mktemp -d); trap 'rm -rf "$work"' EXIT
@@ -41,7 +41,9 @@ python3 "$here/tools/build_sources.py" microsoft "$(find "$work/ms" -iname '*dan
 echo "Apple"
 apple=$raw/kishikawakatsumi/applelocalization-data/HEAD/data.sql
 # The newest iOS is the last table, and the parts are named aa, ab, ac ...
-parts=(); for p in {a..z}{a..z}; do curl -fsI --max-time 30 "$apple.$p" >/dev/null || break; parts+=("$p"); done
+mapfile -t parts < <(echo {a..z}{a..z} | tr ' ' '\n' |
+  xargs -P 16 -I{} sh -c "curl -fs --max-time 30 -r 0-0 -o /dev/null '$apple.{}' && echo {}" | sort)
+echo "  ${#parts[@]} parts"
 start=${#parts[@]}; table=
 while (( start > 0 )); do
   start=$(( start - 1 )); p=${parts[start]}

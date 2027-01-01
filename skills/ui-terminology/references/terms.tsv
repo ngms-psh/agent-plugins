@@ -55,7 +55,7 @@ Answer a question	Go to the step before	Back	Return to previous	197	14	3	Tilbage
 Answer a question	Close a message	OK	Got it!, Understood, Acknowledge	846	36	3	OK	OK	
 Answer a question	Close a window	Close	Dismiss window, Exit view	190	20	4	Luk	Luk	Luk
 Answer a question	Yes to access	Allow	Grant access, Permit	128	18	2	Tillad	Tillad	Tillad
-Answer a question	No to access	Don't Allow	Deny access, Refuse permission	120	0	0	Tillad ikke		
+Answer a question	No to access	Don't Allow	Deny access, Refuse permission	120	10	0	Tillad ikke	Tillad ikke	
 Answer a question	Yes to terms	Agree	I accept everything	17	1	0	Enig	Acceptér	
 Answer a question	No to terms or an invitation	Decline	Reject offer	72	5	2	Afvis	Afvis	Afslå
 Answer a question	Yes to an invitation	Accept	Approve invite	74	2	1	Accepter	Accepter	acceptere
@@ -153,7 +153,7 @@ Settings	Get the newer version	Update	Upgrade now, Patch	68	4	7	Opdater	Opdater	
 Settings	Put it on the device	Install	Deploy to device	33	4	4	Installer	Installer	installere
 Settings	Turn off and on	Restart	Reboot system, Power cycle	21	9	1	Start igen	Genstart	genstarte
 Settings	Turn the device off	Shut Down	Power down, Terminate system	11	0	1	Luk ned		lukke
-Settings	Prepare for use	Set Up	Configure, Initialize, Provision	72	7	1	Indstil	Konfigurer	konfigurere
+Settings	Prepare for use	Set Up	Configure, Initialize, Provision	74	7	1	Indstil	Konfigurer	konfigurere
 Settings	Change how it works	Customize	Tailor, Personalize experience	30	6	2	Tilpas	Tilpas	Tilpas
 Settings	Help for sight, hearing, touch	Accessibility	Ease of access features	98	11	1	Tilgængelighed	Hjælpefunktioner	tilgængelighed
 Settings	Energy	Battery	Power reserves	37	4	1	Batteri	Batteri	batteri
@@ -190,7 +190,7 @@ Everyday nouns	Written thing	Message	Communication item	113	1	9	Besked	Besked	me
 Everyday nouns	Written for oneself	Notes	Memo entries, Annotations	73	3	2	Noter	Noter	Noter
 Everyday nouns	Words about it	Description	Explanatory text	71	4	0	Beskrivelse	Beskrivelse	
 Everyday nouns	Its heading	Title	Headline label	130	3	3	Titel	Titel	Titel
-Everyday nouns	What kind	Type	Classification, Kind of entity	88	4	5	Type	Type	VÆRDITYPE
+Everyday nouns	What kind	Type	Classification, Kind of entity	88	5	5	Type	Type	VÆRDITYPE
 Everyday nouns	Its condition	Status	Current condition, State overview	51	3	10	Status	Status	betalingsstatus
 Everyday nouns	How many	Count	Quantity total	19	0	1	antal		TÆL
 Everyday nouns	Words to find it by	Tags	Label metadata	36	1	2	Tags	Tags	Kategorier
