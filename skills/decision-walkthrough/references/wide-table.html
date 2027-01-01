@@ -1,0 +1,20 @@
+<!-- A table whose first column stays in place when it is scrolled sideways.
+     In an HTML widget in the chat, keep the var() names if the tool gives them; otherwise the fallback colours are used.
+     Two fixed columns: also set the second cell to position: sticky with left equal to the width of the first. Both then need a fixed width.
+     The cells must have a solid background, or the text scrolls through them. -->
+<style>
+.wide { overflow-x: auto; border: 1px solid var(--border, #ccc); border-radius: 8px; }
+.wide table { border-collapse: separate; border-spacing: 0; font-size: 15px; font-variant-numeric: tabular-nums; }
+.wide th, .wide td { box-sizing: border-box; min-width: 100px; padding: 9px 10px; text-align: right; color: var(--text-primary, #111); background: var(--surface-1, #fff); border-bottom: 1px solid var(--border, #ccc); }
+.wide thead th { vertical-align: bottom; }
+.wide tr > :first-child { position: sticky; left: 0; z-index: 2; min-width: 80px; text-align: left; white-space: nowrap; border-right: 1px solid var(--border, #ccc); }
+.wide tbody tr:last-child > * { border-bottom: 0; }
+</style>
+<p>What the numbers are, and their unit.</p>
+<div class="wide"><table>
+<thead><tr><th>Amount</th><th>Option A</th><th>Option B</th></tr></thead>
+<tbody>
+<tr><th>1</th><td>3</td><td>4</td></tr>
+<tr><th>5</th><td>10</td><td>12</td></tr>
+</tbody>
+</table></div>

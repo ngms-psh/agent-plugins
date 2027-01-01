@@ -57,6 +57,7 @@ Explain how it works today before you propose a change to it. Use the real names
 - **One table with everything in it,** however wide. The reader can scroll sideways, but cannot compare across two tables. Never split it to make it fit a phone.
 - **What is compared stands in the columns,** and the situations or amounts stand in the rows. Keep that layout every time the table is shown again, with the same order and the same names. New options become new columns.
 - Write above the table what the numbers are, and their unit.
+- **Too wide for a phone,** usually more than three columns? If you can show HTML in the chat, use [wide-table.html](references/wide-table.html), where the first column stays in place. Judge it yourself. Small tables stay as text.
 
 ## Written for a phone
 
