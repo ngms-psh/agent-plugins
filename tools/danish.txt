@@ -1,0 +1,72 @@
+# word | Danish, where the most used text is not the best | avoid in Danish
+Edit|Rediger|Modificer, Tilpas oplysninger, Ret oplysninger
+Save|Gem|Gem ændringer, Lagr
+Cancel|Annuller|Fortryd handling, Afbestil
+Discard|Kassér|Forkast
+Done|OK|
+Add|Tilføj|Opret ny post
+Create|Opret|Lav ny
+Copy|Kopier|
+Restore|Gendan|Genskab
+Delete|Slet|Destruer, Udslet
+Remove|Fjern|Tag væk
+Erase|Slet|
+Recently Deleted|Slettet for nylig|Slettede filer, Slettede elementer, Senest slettet, Fjernede filer
+Uninstall|Afinstaller|
+Turn On|Slå til|Tænd for funktion, Aktiver funktion
+Turn Off|Slå fra|Sluk for funktion, Deaktiver funktion
+On|Til|Aktiveret tilstand
+Off|Fra|Deaktiveret tilstand
+Not Set|Ikke indstillet|Udefineret
+Connected|Tilsluttet|Forbindelse etableret
+Not Connected|Ikke tilsluttet|Ingen tilslutning etableret
+Searching…|Søger…|
+Loading…|Indlæser…|Henter data, Vent venligst
+Required|Påkrævet|
+Optional|Valgfrit|Ikke påkrævet
+Continue|Fortsæt|Videre
+Back|Tilbage|Tilbage til listen, Returner
+OK|OK|Forstået, Jeg er med
+Agree|Accepter|
+Not Now|Ikke nu|Måske senere
+Try Again|Prøv igen|Forsøg igen, Gentag handling
+Submit|Send|
+Show More|Vis mere|
+Show Less|Vis mindre|Fold sammen
+Details|Detaljer|
+Options|Valgmuligheder|
+Preview|Forhåndsvisning|
+Info|Info|
+Learn More|Læs mere|Lær mere, Opdag mere
+Download|Hent|Nedhent
+Upload|Upload|Læg op, Læg filer op
+Forward|Videresend|
+Attach|Vedhæft|
+Files|Filer|Dokumentarkiv
+Sign In|Log ind|Autentificer
+Sign Out|Log ud|Afslut session
+Password|Adgangskode|Kodeord
+Change Password|Skift adgangskode|Rediger adgangskode, Ændr adgangskode
+User Name|Brugernavn|Loginnavn
+Email|E-mail|Elektronisk post
+Administrator|Administrator|Ejer af systemet
+Users|Brugere|Personer med adgang
+Settings|Indstillinger|Opsætning
+General|Generelt|Øvrigt
+Notifications|Notifikationer|Varslinger
+Mute|Slå lyden fra|Gør tavs
+Unmute|Slå lyden til|
+Privacy|Privatliv|
+Location|Placering|
+Network|Netværk|Forbindelseslag
+Wi-Fi|Wi-Fi|Trådløst internet
+Restart|Genstart|Genstart systemet
+Set Up|Konfigurer|Klargør system
+Call|Ring op|Foretag opkald
+Answer|Besvar|
+End Call|Afslut opkald|Afbryd opkald
+Hold|Sæt på hold|
+Description|Beskrivelse|
+Count|Antal|
+Home|Hjem|
+Software Update|Softwareopdatering|

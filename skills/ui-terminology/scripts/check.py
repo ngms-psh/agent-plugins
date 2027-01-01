@@ -90,12 +90,12 @@ def main():
                 known.add(plain(line.split("|")[1]))
 
     better = {}
-    if not args.danish:
-        table = Path(__file__).resolve().parent.parent / "references/terms.tsv"
-        for line in table.read_text("utf-8").splitlines()[1:]:
-            _, meaning, word, avoid, *_ = line.split("\t")
-            for other in avoid.split(", "):
-                better[plain(other)] = f"{word} ({meaning.lower()})"
+    table = Path(__file__).resolve().parent.parent / "references/terms.tsv"
+    for line in table.read_text("utf-8").splitlines()[1:]:
+        _, meaning, *words = line.split("\t")
+        word, avoid = words[2:4] if args.danish else words[:2]
+        for other in filter(None, avoid.split(", ")):
+            better[plain(other)] = f"{word} ({meaning.lower()})"
 
     found = defaultdict(list)
     for path in files(args.paths):

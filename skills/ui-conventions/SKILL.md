@@ -19,6 +19,8 @@ Write two sentences: who it is for, and what it does for them. This is the **fou
 
 *Example: a system is built to help one person who never signs in. In the data model that person is a user like the rest. To everybody who opens the settings, that person is the reason the system exists, so they stand at the top of Settings, as your own name does on a phone, and not in the list of users.*
 
+The foundation is often not a person. In a system for a greenhouse it is the greenhouse. A name belongs at the top only when it is the reader's own account, or the person the system exists for. Anybody else is found under "Users".
+
 ### 2. What do people come to do?
 
 List the tasks as the person would say them, with how often and how much depends on it:
@@ -46,6 +48,7 @@ Write the menu as an indented list with names only, before any design:
 - What belongs to one task stays with that task. Settings hold what applies to everything and is changed rarely.
 - 5 to 7 groups at the top and about 10 rows on a page is plenty. More than 15 rows need a subpage.
 - Everything on a page about one thing concerns that thing.
+- **A row explains itself.** Somebody who sees it for the first time knows what it is and why it is there. A lone name or number needs a label, or it is in the wrong place. A phone number for alerts belongs under "Notifications", not under the person who has it.
 
 ### 5. Test the structure
 

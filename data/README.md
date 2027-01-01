@@ -14,7 +14,7 @@ This project is not connected to Apple, Google or Microsoft. Owners who want a s
 
 ## Update
 
-Once a year, when a new major iOS is out:
+Once a month:
 
 1. Get the raw texts. [tools/fetch_sources.sh](../tools/fetch_sources.sh) does it, and finds the newest iOS in the Apple data.
 2. It runs `tools/build_sources.py` for each source and then `tools/build_terms.py`, which prints the words to look at again.

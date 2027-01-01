@@ -40,6 +40,9 @@ class Check(unittest.TestCase):
     def test_avoided_word_names_the_better_one(self):
         self.assertRegex(check("<button>Maybe later</button>"), r"AVOID +Maybe later +-> +Not Now")
 
+    def test_avoided_danish_word_names_the_better_one(self):
+        self.assertRegex(check("<h2>Slettede filer</h2>", "--danish"), r"AVOID +Slettede filer +-> +Slettet for nylig")
+
     def test_known_words_pass(self):
         self.assertIn("2 texts: 0 avoid, 0 unknown, 0 mixed", check("<button>Save</button>\n<button>Cancel</button>"))
 

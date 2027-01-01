@@ -34,8 +34,24 @@ def danish(word):
     return best
 
 
-out = ["area\tmeaning\tword\tavoid\tapple\tgoogle\tmicrosoft\tdanish_apple\tdanish_google\tdanish_microsoft"]
+chosen = {}
+for line in (ROOT / "tools/danish.txt").read_text("utf-8").splitlines():
+    if line and not line.startswith("#"):
+        word, text, avoid = line.split("|")
+        chosen[word] = (text, avoid)
+
+
+def choose(word, texts):
+    """The Danish word to use: picked by hand, else the first of Apple, Google and Microsoft."""
+    if word in chosen:
+        return chosen[word]
+    text = next((t for t in texts if t), "")
+    return text[:1].upper() + text[1:], ""
+
+
+out = ["area\tmeaning\tword\tavoid\tdanish\tdanish_avoid\tapple\tgoogle\tmicrosoft\tdanish_apple\tdanish_google\tdanish_microsoft"]
 area = ""
+seen = set()
 for line in (ROOT / "tools/concepts.txt").read_text("utf-8").splitlines():
     if line.startswith("["):
         area = line.strip("[]")
@@ -48,7 +64,11 @@ for line in (ROOT / "tools/concepts.txt").read_text("utf-8").splitlines():
             used = [count(source, other) for source in SOURCES]
             if sum(used[:2]) > 2:
                 print(f"in use: {other} {used} (avoided for {word} {counts})")
-        out.append("\t".join([area, meaning, word, avoid, *map(str, counts), *danish(word)]))
+        texts = danish(word)
+        seen.add(word)
+        out.append("\t".join([area, meaning, word, avoid, *choose(word, texts), *map(str, counts), *texts]))
+if set(chosen) - seen:
+    sys.exit(f"In danish.txt but not in concepts.txt: {sorted(set(chosen) - seen)}")
 path = ROOT / "skills/ui-terminology/references/terms.tsv"
 path.write_text("\n".join(out) + "\n", "utf-8")
 print(f"{len(out) - 1} words")

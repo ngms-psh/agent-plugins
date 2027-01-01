@@ -1,202 +1,203 @@
-area	meaning	word	avoid	apple	google	microsoft	danish_apple	danish_google	danish_microsoft
-Change something	Open something to change it	Edit	Modify, Amend, Adjust details, Customize details	198	13	4	Rediger	Rediger	redigere
-Change something	Keep what was changed	Save	Save changes, Apply changes, Persist	139	18	2	Gem	Gem	Gem
-Change something	Leave without keeping changes	Cancel	Abort, Never mind, Go back without saving	1279	57	4	Annuller	Annuller	annullere
-Change something	Throw away what was typed	Discard	Drop changes, Abandon	4	2	2	Slet	Kassér	kassere
-Change something	Finish and close	Done	Finish up, I'm done	491	34	0	OK	Udfør	
-Change something	Make a new thing	Add	Create new entry, Register new	175	12	2	Tilføj	Tilføj	Tilføj
-Change something	Make a document or an account	Create	Establish, Generate new	30	1	6	Opret	Opret	oprette
-Change something	Make a copy of it here	Duplicate	Clone, Replicate	39	0	7	Dubler		dublet
-Change something	Copy to the clipboard	Copy	Copy to clipboard now	97	5	2	Kopier	Kopiér	forekomst
-Change something	Insert what was copied	Paste	Insert clipboard	32	2	1	Sæt ind	Indsæt	sætte ind
-Change something	Give it another name	Rename	Change name of, Relabel	36	7	1	Omdøb	Omdøb	Omdøb
-Change something	Put it somewhere else	Move	Relocate, Transfer to	50	2	1	Flyt	Flyt	flytte
-Change something	Take back the last step	Undo	Revert last action, Roll back	53	11	3	Fortryd	Fortryd	annullering
-Change something	Do the step again	Redo	Reapply	41	1	3	Gentag	Annuller fortryd	gøre igen
-Change something	Go back to how it was from the start	Reset	Restore to original configuration	74	10	7	Nulstil	Nulstil	nulstille
-Change something	Get back something deleted or backed up	Restore	Bring back, Recover item, Undelete	11	4	5	Gendan	Gendan	gendanne
-Change something	Put another in its place	Replace	Swap out, Substitute	33	3	2	Erstat	Erstat	ERSTAT
-Change something	Choose one of several	Select	Pick one, Make a selection	71	5	3	Vælg	Vælg	markere
-Change something	Choose everything	Select All	Mark everything	61	5	1	Vælg alt	Markér alle	Markér alt
-Change something	Remove a selection	Clear	Empty out, Wipe selection	121	9	5	Ryd	Ryd	rydde
-Remove something	Destroy it	Delete	Erase permanently, Destroy, Purge, Trash it	331	32	2	Slet	Slet	Slet
-Remove something	Take it out of here, it still exists	Remove	Detach, Take away, Unlist	238	19	1	Fjern	Fjern	fjerne
-Remove something	Delete everything on a device	Erase	Wipe, Purge all	12	1	3	Slet	Ryd	slette
-Remove something	Place for deleted things	Recently Deleted	Deleted files, Recycle storage, Removed items	13	0	0	Slettet for nylig		
-Remove something	Put away without deleting	Archive	Move to storage	29	5	6	Arkiver	Arkivér	arkiv
-Remove something	Take it off this device	Uninstall	Remove installation	3	5	2	Fjern	Afinstaller	fjerne
-On, off and state	Start a function	Turn On	Enable functionality, Switch on, Activate now	127	18	2	Slå til	Aktivér	aktivere
-On, off and state	Stop a function	Turn Off	Disable functionality, Switch off, Deactivate now	136	12	3	Slå fra	Deaktiver	deaktivere
-On, off and state	State: it is running	On	Enabled state, Currently active	429	42	0	Til	Til	
-On, off and state	State: it is not running	Off	Inactive state, Currently disabled	652	59	0	Fra	Fra	
-On, off and state	The system picks	Automatic	Auto-managed, System-determined	74	3	2	Automatisk	Automatisk	Automatisk
-On, off and state	Nothing chosen	None	No selection made, N/A	288	36	0	Ingen	Ingen	
-On, off and state	No value yet	Not Set	Unconfigured, Empty value	41	7	0	Ikke indstillet	Ikke angivet	
-On, off and state	Works, has contact	Connected	Connection established, Link active	59	10	0	Tilsluttet	Forbundet	
-On, off and state	No contact	Not Connected	Disconnected state, No link	50	3	0	Ikke tilsluttet	Ikke forbundet	
-On, off and state	No network	Offline	Network unavailable state	10	0	5	Offline		
-On, off and state	Trying to get contact	Connecting…	Establishing connection	72	8	0	Opretter forbindelse…	Opretter forbindelse…	
-On, off and state	Fetching content	Loading…	Fetching data, Please hold on	192	12	0	Indlæser…	Indlæser…	
-On, off and state	Keeping it now	Saving…	Persisting changes	12	2	0	Gemmer…	Gemmer...	
-On, off and state	Looking for something	Searching…	Scanning for results	48	3	0	Søger	Søger	
-On, off and state	Waiting for its turn	Waiting…	Queued state, Pending processing	29	0	1	Venter…		Venter
-On, off and state	Cannot be used now	Unavailable	Not operational, Out of service	68	6	4	Ikke tilgængelig	Ikke tilgængelig	ikke tilgængelig
-On, off and state	Something went wrong	Error	Malfunction, Issue detected	58	4	1	Fejl	Fejl	fejl
-On, off and state	It is finished	Completed	Successfully finished	43	1	2	Gennemført	Udført	Fuldførte
-On, off and state	Nothing to show	No Results	Nothing matched, Zero hits	58	0	0	Ingen resultater		
-On, off and state	Changed just now	Just now	Moments ago	17	2	0	Lige nu	Lige nu	
-On, off and state	Default choice	Default	Standard preset	120	16	1	Standard	Standard	standard
-On, off and state	Recommended choice	Recommended	Our suggestion, Best choice for you	16	0	1	Anbefalet		Anbefalet
-On, off and state	Needed	Required	Mandatory field	62	0	0	Påkrævet		
-On, off and state	Not needed	Optional	Non-mandatory	74	1	1	valgfrit	Valgfrit	valgfri
-Answer a question	Accept and go on	Continue	Proceed, Move forward	492	11	0	Fortsæt	Fortsæt	
-Answer a question	Go to the next step	Next	Advance, Onwards	206	14	1	Næste	Næste	Næste
-Answer a question	Go to the step before	Back	Return to previous	197	14	3	Tilbage	Tilbage	BACK-knap
-Answer a question	Close a message	OK	Got it!, Understood, Acknowledge	846	36	3	OK	OK	
-Answer a question	Close a window	Close	Dismiss window, Exit view	190	20	4	Luk	Luk	Luk
-Answer a question	Yes to access	Allow	Grant access, Permit	128	18	2	Tillad	Tillad	Tillad
-Answer a question	No to access	Don't Allow	Deny access, Refuse permission	120	10	0	Tillad ikke	Tillad ikke	
-Answer a question	Yes to terms	Agree	I accept everything	17	1	0	Enig	Acceptér	
-Answer a question	No to terms or an invitation	Decline	Reject offer	72	5	2	Afvis	Afvis	Afslå
-Answer a question	Yes to an invitation	Accept	Approve invite	74	2	1	Accepter	Accepter	acceptere
-Answer a question	Later	Not Now	Maybe later, Remind me another time, No thanks	299	11	0	Ikke nu	Ikke nu	
-Answer a question	Pass over a step	Skip	Bypass, Jump over	73	5	1	Spring over	Spring over	springe over
-Answer a question	Do it again after a failure	Try Again	Retry operation, Attempt again, Re-run	103	8	0	Prøv igen	Prøv igen	
-Answer a question	Say that it is right	Confirm	Validate choice, Affirm	52	7	2	Bekræft	Bekræft	bekræfte
-Answer a question	Start it	Start	Initiate, Launch process, Kick off	48	9	18	Start	Start	Startskærm
-Answer a question	Stop it	Stop	Terminate, Halt, Cease	101	10	3	Stop	Stop	stoppe
-Answer a question	Begin using something	Get Started	Begin your journey, Dive in, Let's go	81	1	4	Kom i gang	Kom godt i gang	Kom i gang
-Answer a question	Send a form	Submit	Dispatch, Send in form	26	1	2	Send	Send	indsende
-Find and look	Look for something	Search	Find anything, Lookup	192	14	18	Søg	Søg	Søg
-Find and look	Show only some	Filter	Narrow down, Refine results	44	2	8	Filtrer	Filter	FILTRER
-Find and look	Put in order	Sort By	Ordering, Arrange according to	35	2	0	Sorter efter	Sortér efter	
-Find and look	See it all	Show All	Display everything, View complete list	50	4	0	Vis alle	Vis alle	
-Find and look	See more	Show More	Expand further, Reveal more	63	2	0	Vis flere	Se mere	
-Find and look	See less	Show Less	Collapse content	29	0	0	Vis færre		
-Find and look	More about it	Details	In-depth information, Specifics	86	4	2	Oplysninger	Detaljer	Detaljer
-Find and look	Facts about it	Info	Information panel	60	0	4	Info		oplysninger
-Find and look	Explain more	Learn More	Discover more, Read all about it	466	13	0	Læs mere…	Få flere oplysninger	
-Find and look	More choices	More	Additional actions, Extra options	213	4	3	Mere	Mere	Mere
-Find and look	Choices	Options	Possibilities, Preferences panel	83	2	2	Indstillinger	Valgmuligheder	Indstillinger
-Find and look	See it before	Preview	Sneak peek	40	6	9	Eksempel	Forhåndsvisning	eksempel
-Find and look	Open it	Open	Launch item	177	9	5	Åbn	Åbn	åben
-Find and look	Fetch the newest	Refresh	Reload data, Resync view	17	4	1	Opdater	Opdater	opdatere
-Find and look	What happened before	History	Activity chronicle, Past events	22	3	8	Historik	Historik	historik
-Find and look	Used lately	Recents	Recently accessed items	48	1	0	Seneste	Seneste	
-Find and look	Marked as liked	Favorites	Starred collection, Preferred items	68	1	6	Favoritter	Favoritter	favoritter
-Find and look	Get help	Help	Assistance, Support hub	22	2	2	Hjælp	Hjælp	hjælp
-Files and sharing	Get it to this device	Download	Fetch file, Retrieve	100	3	6	Hent	Download	downloade
-Files and sharing	Send it from this device	Upload	Transfer file, Push file	0	0	6			uploade
-Files and sharing	Send it to somebody	Share	Distribute, Spread	211	14	7	Del	Del	dele
-Files and sharing	Send a message	Send	Dispatch, Transmit	69	6	4	Send	Send	sende
-Files and sharing	Answer a message	Reply	Respond to message	35	3	6	Svar	Svar	svar
-Files and sharing	Send it on	Forward	Pass along	60	1	3	Frem	Videresend	Frem
-Files and sharing	On paper	Print	Produce hard copy	29	1	0	Udskriv	Udskriv	
-Files and sharing	Bring in from another place	Import	Ingest, Pull in data	6	4	2	Importer	Importér	importere
-Files and sharing	Take out to another place	Export	Extract data	21	1	1	Eksporter	Eksportér	eksportere
-Files and sharing	Attach a file	Attach	Affix file	5	0	2	Vedlæg		bringe til overfladen
-Files and sharing	Copy kept for safety	Backup	Safety copy, Snapshot archive	14	1	6	Sikkerhedskopi	Sikkerheds­kopiering	Azure Backup
-Files and sharing	Make that copy now	Back Up Now	Run backup process	2	0	0	Sikkerhedskopier nu		
-Files and sharing	Keep the same everywhere	Sync	Harmonize data, Synchronization process	5	4	4	Synkroniser	Synkroniser	datasynkronisering
-Files and sharing	Room for data	Storage	Data capacity, Disk repository	22	4	8	Lagringsplads	Lagerplads	lager
-Files and sharing	A place for files	Folder	Collection bin	47	2	3	Mappe	Mappe	mappe
-Files and sharing	Files	Files	Documents repository, File management	34	5	5	Arkiver	Filer	Filer
-Files and sharing	Pictures	Photos	Image gallery assets	171	1	11	Fotos	Fotos	Billeder
-Account and sign-in	Get into the account	Sign In	Authenticate, Log on to your account	115	6	3	Log ind	Log ind	Log på
-Account and sign-in	Leave the account	Sign Out	Terminate session, Log off	55	0	3	Log ud		Log af
-Account and sign-in	Make an account	Create Account	Register profile, Sign up today	6	0	0	Opret konto		
-Account and sign-in	The account	Account	User profile entity	65	2	13	Konto	Konto	konto
-Account and sign-in	What the person is called	Name	Full designation	195	11	1	Navn	Navn	navn
-Account and sign-in	Secret word	Password	Secret phrase, Access credential	132	14	1	Adgangskode	Adgangskode	adgangskode
-Account and sign-in	Secret number	Passcode	Numeric secret, PIN credential	35	0	2	Kode		adgangskode
-Account and sign-in	Code sent to the person	Verification Code	One-time secret, Authentication digits	8	0	1	Bekræftelseskode		bekræftelseskode
-Account and sign-in	Could not remember it	Forgot Password?	Lost your credentials?	12	0	0	Glemt adgangskode?		
-Account and sign-in	Change it	Change Password	Update credentials, Modify password	11	1	0	Skift adgangskode	Skift adgangskode	
-Account and sign-in	Name used to sign in	User Name	Login identity	16	0	1	Brugernavn		brugernavn
-Account and sign-in	Mail address	Email	Electronic mail address, E-mail contact	100	8	10	E-mail	Mail	mail
-Account and sign-in	Phone number	Phone Number	Telephonic contact	36	3	1	Telefonnummer	Telefonnummer	telefonnummer
-Account and sign-in	Where somebody lives	Address	Physical location details	52	3	7	Adresse	Adresse	adresse
-Account and sign-in	Prove who you are	Verify	Validate identity	17	0	1	Bekræft		bekræfte
-Account and sign-in	What somebody may do	Permissions	Access entitlements, Authorization levels	5	4	3	Tilladelser	Tilladelser	Tilladelser
-Account and sign-in	Who may use it	Users	Accounts population, People with access	4	2	1	Brugere	Brugere	Brugere
-Account and sign-in	Runs the system	Administrator	Superuser, Master account	0	0	15			Administratorkonto
-Account and sign-in	Ask somebody to join	Invite	Extend an invitation	18	0	6	Inviter		Inviter
-Account and sign-in	Group of people	Group	Cohort, People collection	39	2	14	Gruppe	Gruppe	gruppe
-Account and sign-in	People one knows	Contacts	Address entries, People directory	104	9	2	Kontakter	Kontakter	Kontakter
-Settings	Where things are set up	Settings	Preferences hub, Configuration	326	37	7	Indstillinger	Indstillinger	Indstillinger
-Settings	Setting that fits nowhere else	General	Miscellaneous, Various, Other settings	79	7	4	Generelt	Generelt	Generelt
-Settings	Seldom needed settings	Advanced	Expert mode, Power user options	32	5	0	Avanceret	Avanceret	
-Settings	Facts about the system	About	System information overview	36	2	6	Om	Om	Om
-Settings	Words and region	Language & Region	Localization preferences	9	0	0	Sprog & område		
-Settings	Language	Language	Locale, Linguistic setting	33	5	3	Sprog	Sprog	Sprog
-Settings	Light, dark, size	Appearance	Look and feel, Visual theme settings	30	1	0	Udseende	Udseende	
-Settings	Dark colors	Dark Mode	Night appearance	9	1	1	Mørk tilstand	Mørk tilstand	Mørk tilstand
-Settings	Messages that pop up	Notifications	Alerts center, Push messaging	119	17	4	Notifikationer	Notifikationer	Meddelelser
-Settings	Sounds	Sounds	Audio cues, Sound preferences	31	0	0	Lyde		
-Settings	How loud	Volume	Loudness level, Audio intensity	58	2	2	Lydstyrke	Lydstyrke	enhed
-Settings	Silence	Mute	Silence audio	67	6	3	Lydløs	Slå lyden fra	Slå mikrofon fra
-Settings	Undo silence	Unmute	Restore audio	27	2	3	Slå lyd til	Slå lyden til	Slå lyden til
-Settings	Who sees what	Privacy	Data visibility	48	7	8	Anonymitet	Privatliv	Beskyttelse af personlige oplysninger
-Settings	Protection	Security	Protection center	18	4	5	Sikkerhed	Sikkerhed	Sikkerhed
-Settings	Keep out	Block	Ban, Deny list	19	1	7	Bloker	Bloker	blok
-Settings	Let in again	Unblock	Remove from deny list	10	2	1	Fjern blokering	OPHÆV BLOKERING	fjerne blokering
-Settings	Connection settings	Network	Connectivity layer	20	2	5	Netværk	Netværk	netværk
-Settings	Wireless network	Wi-Fi	Wireless internet	44	3	3	Wi-Fi	Wi-Fi	WiFi
-Settings	Wireless devices	Bluetooth	Wireless accessories link	39	12	1	Bluetooth	Bluetooth	
-Settings	Network over phone	Cellular	Mobile broadband connectivity	26	0	2	Mobilnetværk		mobilnetværk
-Settings	Things connected to it	Devices	Hardware endpoints, Registered units	30	3	3	Enheder	Enheder	Enheder
-Settings	Use the microphone	Microphone	Audio input device	52	5	3	Mikrofon	Mikrofon	mikrofon
-Settings	Use the camera	Camera	Visual capture device	109	10	6	Kamera	Kamera	Kamera
-Settings	Where it is	Location	Geographic position	140	12	12	Lokalitet	Lokation	placering
-Settings	Newer version	Software Update	System upgrade, Patch management	27	0	1	Softwareopdatering		programopdatering
-Settings	Get the newer version	Update	Upgrade now, Patch	68	4	7	Opdater	Opdater	opdatere
-Settings	Put it on the device	Install	Deploy to device	33	4	4	Installer	Installer	installere
-Settings	Turn off and on	Restart	Reboot system, Power cycle	21	9	1	Start igen	Genstart	genstarte
-Settings	Turn the device off	Shut Down	Power down, Terminate system	11	0	1	Luk ned		lukke
-Settings	Prepare for use	Set Up	Configure, Initialize, Provision	74	7	1	Indstil	Konfigurer	konfigurere
-Settings	Change how it works	Customize	Tailor, Personalize experience	30	6	2	Tilpas	Tilpas	Tilpas
-Settings	Help for sight, hearing, touch	Accessibility	Ease of access features	98	11	1	Tilgængelighed	Hjælpefunktioner	tilgængelighed
-Settings	Energy	Battery	Power reserves	37	4	1	Batteri	Batteri	batteri
-Settings	Pay regularly	Subscription	Recurring plan	8	2	5	Abonnement	Abonnement	abonnement
-Settings	What it costs	Price	Cost amount	12	0	3	Pris		pris
-Settings	Money to pay with	Payment Method	Payment instrument	12	0	1	Betalingsmetode		betalingsmetode
-Time	Day	Date	Calendar day value	101	2	2	Dato	Dato	DATO
-Time	Hour and minute	Time	Time value, Clock time	94	4	3	Tid	Tid	TID
-Time	Begins	Starts	Commencement	13	0	0	Starter		
-Time	Ends	Ends	Termination time	15	0	0	Slutter		
-Time	How long	Duration	Time span	65	4	3	Varighed	Varighed	varighed
-Time	How often it comes back	Repeat	Recurrence pattern	38	2	3	Gentag	Gentag	Gentag
-Time	Never	Never	At no time	79	11	0	Aldrig	Aldrig	
-Time	Every day	Every Day	On a daily basis	21	1	0	Hver dag	Hver dag	
-Time	This day	Today	Current day	139	7	4	I dag	I dag	I dag
-Time	The day before	Yesterday	The day prior	55	4	0	I går	I går	
-Time	The day after	Tomorrow	Following day	34	2	0	I morgen	I morgen	
-Time	Something to remember	Reminder	Memory nudge	21	0	2	Påmindelse		påmindelse
-Time	Plan for time	Schedule	Time plan configuration	30	6	9	Tidsplan	Tidsplan	planlægge
-Time	Wake up or warn	Alarm	Alert time	48	4	1	Alarm	Alarm	
-Sound, video and calls	Start playing	Play	Begin playback	254	4	3	Afspil	Afspil	Afspil
-Sound, video and calls	Stop for a while	Pause	Suspend playback	140	7	1	Pause	Sæt på pause	Afbryd midlertidigt
-Sound, video and calls	Go on	Resume	Continue playback	55	4	3	Genoptag	Genoptag	CV
-Sound, video and calls	Catch sound or video	Record	Capture audio	25	0	10	Optag		post
-Sound, video and calls	Ring somebody	Call	Initiate call, Dial contact	92	4	11	Ring til	Ring op	Opkald
-Sound, video and calls	Finish the call	End Call	Terminate call, Hang up now	14	0	2	Slut opkald		Afslut opkald
-Sound, video and calls	Take the call	Answer	Pick up call	9	1	2	Svar	Besvar	besvar
-Sound, video and calls	Calls that were not taken	Missed Calls	Unanswered calls log	1	1	0	Ubesvarede opkald	Ubesvarede opkald	
-Sound, video and calls	Message left by voice	Voicemail	Voice recording inbox	21	3	5	Telefonsvarer	Telefonsvarer	talebesked
-Sound, video and calls	Put aside	Hold	Park call	16	0	7	Udsæt		fastfrysning
-Sound, video and calls	Where the sound comes out	Speaker	Audio output device	46	1	3	Højttaler	Højttaler	højttaler
-Sound, video and calls	Texts on video	Subtitles	On-screen text	8	0	0	Undertekster		
-Everyday nouns	Written thing	Message	Communication item	113	1	9	Besked	Besked	meddelelse
-Everyday nouns	Written for oneself	Notes	Memo entries, Annotations	73	3	2	Noter	Noter	Noter
-Everyday nouns	Words about it	Description	Explanatory text	71	4	0	Beskrivelse	Beskrivelse	
-Everyday nouns	Its heading	Title	Headline label	130	3	3	Titel	Titel	Titel
-Everyday nouns	What kind	Type	Classification, Kind of entity	88	5	5	Type	Type	VÆRDITYPE
-Everyday nouns	Its condition	Status	Current condition, State overview	51	3	10	Status	Status	betalingsstatus
-Everyday nouns	How many	Count	Quantity total	19	0	1	antal		TÆL
-Everyday nouns	Words to find it by	Tags	Label metadata	36	1	2	Tags	Tags	Kategorier
-Everyday nouns	A set of rows	List	Enumeration	55	0	7	Liste		liste
-Everyday nouns	Calendar	Calendar	Date planner	82	9	10	Kalender	Kalender	Kalender
-Everyday nouns	The start page	Home	Main dashboard area, Landing view	203	12	17	Hjem	Hjem	Startside
-Everyday nouns	Overview of state	Overview	Bird's-eye view, At a glance	1	1	1	Oversigt	Oversigt	Oversigt
-Everyday nouns	Record of events	Log	Event journal	17	1	3	Log		logge
-Everyday nouns	Shared line	Link	Hyperlink reference	34	2	12	Link	Sammenflet	sammenkæde
+area	meaning	word	avoid	danish	danish_avoid	apple	google	microsoft	danish_apple	danish_google	danish_microsoft
+Change something	Open something to change it	Edit	Modify, Amend, Adjust details, Customize details	Rediger	Modificer, Tilpas oplysninger, Ret oplysninger	198	13	4	Rediger	Rediger	redigere
+Change something	Keep what was changed	Save	Save changes, Apply changes, Persist	Gem	Gem ændringer, Lagr	139	18	2	Gem	Gem	Gem
+Change something	Leave without keeping changes	Cancel	Abort, Never mind, Go back without saving	Annuller	Fortryd handling, Afbestil	1279	57	4	Annuller	Annuller	annullere
+Change something	Throw away what was typed	Discard	Drop changes, Abandon	Kassér	Forkast	4	2	2	Slet	Kassér	kassere
+Change something	Finish and close	Done	Finish up, I'm done	OK		491	34	0	OK	Udfør	
+Change something	Make a new thing	Add	Create new entry, Register new	Tilføj	Opret ny post	175	12	2	Tilføj	Tilføj	Tilføj
+Change something	Make a document or an account	Create	Establish, Generate new	Opret	Lav ny	30	1	6	Opret	Opret	oprette
+Change something	Make a copy of it here	Duplicate	Clone, Replicate	Dubler		39	0	7	Dubler		dublet
+Change something	Copy to the clipboard	Copy	Copy to clipboard now	Kopier		97	5	2	Kopier	Kopiér	forekomst
+Change something	Insert what was copied	Paste	Insert clipboard	Sæt ind		32	2	1	Sæt ind	Indsæt	sætte ind
+Change something	Give it another name	Rename	Change name of, Relabel	Omdøb		36	7	1	Omdøb	Omdøb	Omdøb
+Change something	Put it somewhere else	Move	Relocate, Transfer to	Flyt		50	2	1	Flyt	Flyt	flytte
+Change something	Take back the last step	Undo	Revert last action, Roll back	Fortryd		53	11	3	Fortryd	Fortryd	annullering
+Change something	Do the step again	Redo	Reapply	Gentag		41	1	3	Gentag	Annuller fortryd	gøre igen
+Change something	Go back to how it was from the start	Reset	Restore to original configuration	Nulstil		74	10	7	Nulstil	Nulstil	nulstille
+Change something	Get back something deleted or backed up	Restore	Bring back, Recover item, Undelete	Gendan	Genskab	11	4	5	Gendan	Gendan	gendanne
+Change something	Put another in its place	Replace	Swap out, Substitute	Erstat		33	3	2	Erstat	Erstat	ERSTAT
+Change something	Choose one of several	Select	Pick one, Make a selection	Vælg		71	5	3	Vælg	Vælg	markere
+Change something	Choose everything	Select All	Mark everything	Vælg alt		61	5	1	Vælg alt	Markér alle	Markér alt
+Change something	Remove a selection	Clear	Empty out, Wipe selection	Ryd		121	9	5	Ryd	Ryd	rydde
+Remove something	Destroy it	Delete	Erase permanently, Destroy, Purge, Trash it	Slet	Destruer, Udslet	331	32	2	Slet	Slet	Slet
+Remove something	Take it out of here, it still exists	Remove	Detach, Take away, Unlist	Fjern	Tag væk	238	19	1	Fjern	Fjern	fjerne
+Remove something	Delete everything on a device	Erase	Wipe, Purge all	Slet		12	1	3	Slet	Ryd	slette
+Remove something	Place for deleted things	Recently Deleted	Deleted files, Recycle storage, Removed items	Slettet for nylig	Slettede filer, Slettede elementer, Senest slettet, Fjernede filer	13	0	0	Slettet for nylig		
+Remove something	Put away without deleting	Archive	Move to storage	Arkiver		29	5	6	Arkiver	Arkivér	arkiv
+Remove something	Take it off this device	Uninstall	Remove installation	Afinstaller		3	5	2	Fjern	Afinstaller	fjerne
+On, off and state	Start a function	Turn On	Enable functionality, Switch on, Activate now	Slå til	Tænd for funktion, Aktiver funktion	127	18	2	Slå til	Aktivér	aktivere
+On, off and state	Stop a function	Turn Off	Disable functionality, Switch off, Deactivate now	Slå fra	Sluk for funktion, Deaktiver funktion	136	12	3	Slå fra	Deaktiver	deaktivere
+On, off and state	State: it is running	On	Enabled state, Currently active	Til	Aktiveret tilstand	429	42	0	Til	Til	
+On, off and state	State: it is not running	Off	Inactive state, Currently disabled	Fra	Deaktiveret tilstand	652	59	0	Fra	Fra	
+On, off and state	The system picks	Automatic	Auto-managed, System-determined	Automatisk		74	3	2	Automatisk	Automatisk	Automatisk
+On, off and state	Nothing chosen	None	No selection made, N/A	Ingen		288	36	0	Ingen	Ingen	
+On, off and state	No value yet	Not Set	Unconfigured, Empty value	Ikke indstillet	Udefineret	41	7	0	Ikke indstillet	Ikke angivet	
+On, off and state	Works, has contact	Connected	Connection established, Link active	Tilsluttet	Forbindelse etableret	59	10	0	Tilsluttet	Forbundet	
+On, off and state	No contact	Not Connected	Disconnected state, No link	Ikke tilsluttet	Ingen tilslutning etableret	50	3	0	Ikke tilsluttet	Ikke forbundet	
+On, off and state	End the contact	Disconnect	Sever connection, Unlink now	Afbryd forbindelse		29	7	1	Afbryd forbindelse	Afbryd forbindelse	afbryde forbindelsen
+On, off and state	No network	Offline	Network unavailable state	Offline		10	0	5	Offline		
+On, off and state	Trying to get contact	Connecting…	Establishing connection	Opretter forbindelse…		72	8	0	Opretter forbindelse…	Opretter forbindelse…	
+On, off and state	Fetching content	Loading…	Fetching data, Please hold on	Indlæser…	Henter data, Vent venligst	192	12	0	Indlæser…	Indlæser…	
+On, off and state	Keeping it now	Saving…	Persisting changes	Gemmer…		12	2	0	Gemmer…	Gemmer...	
+On, off and state	Looking for something	Searching…	Scanning for results	Søger…		48	3	0	Søger	Søger	
+On, off and state	Waiting for its turn	Waiting…	Queued state, Pending processing	Venter…		29	0	1	Venter…		Venter
+On, off and state	Cannot be used now	Unavailable	Not operational, Out of service	Ikke tilgængelig		68	6	4	Ikke tilgængelig	Ikke tilgængelig	ikke tilgængelig
+On, off and state	Something went wrong	Error	Malfunction, Issue detected	Fejl		58	4	1	Fejl	Fejl	fejl
+On, off and state	It is finished	Completed	Successfully finished	Gennemført		43	1	2	Gennemført	Udført	Fuldførte
+On, off and state	Nothing to show	No Results	Nothing matched, Zero hits	Ingen resultater		58	0	0	Ingen resultater		
+On, off and state	Changed just now	Just now	Moments ago	Lige nu		17	2	0	Lige nu	Lige nu	
+On, off and state	Default choice	Default	Standard preset	Standard		120	16	1	Standard	Standard	standard
+On, off and state	Recommended choice	Recommended	Our suggestion, Best choice for you	Anbefalet		16	0	1	Anbefalet		Anbefalet
+On, off and state	Needed	Required	Mandatory field	Påkrævet		62	0	0	Påkrævet		
+On, off and state	Not needed	Optional	Non-mandatory	Valgfrit	Ikke påkrævet	74	1	1	valgfrit	Valgfrit	valgfri
+Answer a question	Accept and go on	Continue	Proceed, Move forward	Fortsæt	Videre	492	11	0	Fortsæt	Fortsæt	
+Answer a question	Go to the next step	Next	Advance, Onwards	Næste		206	14	1	Næste	Næste	Næste
+Answer a question	Go to the step before	Back	Return to previous	Tilbage	Tilbage til listen, Returner	197	14	3	Tilbage	Tilbage	BACK-knap
+Answer a question	Close a message	OK	Got it!, Understood, Acknowledge	OK	Forstået, Jeg er med	846	36	3	OK	OK	
+Answer a question	Close a window	Close	Dismiss window, Exit view	Luk		190	20	4	Luk	Luk	Luk
+Answer a question	Yes to access	Allow	Grant access, Permit	Tillad		128	18	2	Tillad	Tillad	Tillad
+Answer a question	No to access	Don't Allow	Deny access, Refuse permission	Tillad ikke		120	10	0	Tillad ikke	Tillad ikke	
+Answer a question	Yes to terms	Agree	I accept everything	Accepter		17	1	0	Enig	Acceptér	
+Answer a question	No to terms or an invitation	Decline	Reject offer	Afvis		72	5	2	Afvis	Afvis	Afslå
+Answer a question	Yes to an invitation	Accept	Approve invite	Accepter		74	2	1	Accepter	Accepter	acceptere
+Answer a question	Later	Not Now	Maybe later, Remind me another time, No thanks	Ikke nu	Måske senere	299	11	0	Ikke nu	Ikke nu	
+Answer a question	Pass over a step	Skip	Bypass, Jump over	Spring over		73	5	1	Spring over	Spring over	springe over
+Answer a question	Do it again after a failure	Try Again	Retry operation, Attempt again, Re-run	Prøv igen	Forsøg igen, Gentag handling	103	8	0	Prøv igen	Prøv igen	
+Answer a question	Say that it is right	Confirm	Validate choice, Affirm	Bekræft		52	7	2	Bekræft	Bekræft	bekræfte
+Answer a question	Start it	Start	Initiate, Launch process, Kick off	Start		48	9	18	Start	Start	Startskærm
+Answer a question	Stop it	Stop	Terminate, Halt, Cease	Stop		101	10	3	Stop	Stop	stoppe
+Answer a question	Begin using something	Get Started	Begin your journey, Dive in, Let's go	Kom i gang		81	1	4	Kom i gang	Kom godt i gang	Kom i gang
+Answer a question	Send a form	Submit	Dispatch, Send in form	Send		26	1	2	Send	Send	indsende
+Find and look	Look for something	Search	Find anything, Lookup	Søg		192	14	18	Søg	Søg	Søg
+Find and look	Show only some	Filter	Narrow down, Refine results	Filtrer		44	2	8	Filtrer	Filter	FILTRER
+Find and look	Put in order	Sort By	Ordering, Arrange according to	Sorter efter		35	2	0	Sorter efter	Sortér efter	
+Find and look	See it all	Show All	Display everything, View complete list	Vis alle		50	4	0	Vis alle	Vis alle	
+Find and look	See more	Show More	Expand further, Reveal more	Vis mere		63	2	0	Vis flere	Se mere	
+Find and look	See less	Show Less	Collapse content	Vis mindre	Fold sammen	29	0	0	Vis færre		
+Find and look	More about it	Details	In-depth information, Specifics	Detaljer		86	4	2	Oplysninger	Detaljer	Detaljer
+Find and look	Facts about it	Info	Information panel	Info		60	0	4	Info		oplysninger
+Find and look	Explain more	Learn More	Discover more, Read all about it	Læs mere	Lær mere, Opdag mere	466	13	0	Læs mere…	Få flere oplysninger	
+Find and look	More choices	More	Additional actions, Extra options	Mere		213	4	3	Mere	Mere	Mere
+Find and look	Choices	Options	Possibilities, Preferences panel	Valgmuligheder		83	2	2	Indstillinger	Valgmuligheder	Indstillinger
+Find and look	See it before	Preview	Sneak peek	Forhåndsvisning		40	6	9	Eksempel	Forhåndsvisning	eksempel
+Find and look	Open it	Open	Launch item	Åbn		177	9	5	Åbn	Åbn	åben
+Find and look	Fetch the newest	Refresh	Reload data, Resync view	Opdater		17	4	1	Opdater	Opdater	opdatere
+Find and look	What happened before	History	Activity chronicle, Past events	Historik		22	3	8	Historik	Historik	historik
+Find and look	Used lately	Recents	Recently accessed items	Seneste		48	1	0	Seneste	Seneste	
+Find and look	Marked as liked	Favorites	Starred collection, Preferred items	Favoritter		68	1	6	Favoritter	Favoritter	favoritter
+Find and look	Get help	Help	Assistance, Support hub	Hjælp		22	2	2	Hjælp	Hjælp	hjælp
+Files and sharing	Get it to this device	Download	Fetch file, Retrieve	Hent	Nedhent	100	3	6	Hent	Download	downloade
+Files and sharing	Send it from this device	Upload	Transfer file, Push file	Upload	Læg op, Læg filer op	0	0	6			uploade
+Files and sharing	Send it to somebody	Share	Distribute, Spread	Del		211	14	7	Del	Del	dele
+Files and sharing	Send a message	Send	Dispatch, Transmit	Send		69	6	4	Send	Send	sende
+Files and sharing	Answer a message	Reply	Respond to message	Svar		35	3	6	Svar	Svar	svar
+Files and sharing	Send it on	Forward	Pass along	Videresend		60	1	3	Frem	Videresend	Frem
+Files and sharing	On paper	Print	Produce hard copy	Udskriv		29	1	0	Udskriv	Udskriv	
+Files and sharing	Bring in from another place	Import	Ingest, Pull in data	Importer		6	4	2	Importer	Importér	importere
+Files and sharing	Take out to another place	Export	Extract data	Eksporter		21	1	1	Eksporter	Eksportér	eksportere
+Files and sharing	Attach a file	Attach	Affix file	Vedhæft		5	0	2	Vedlæg		bringe til overfladen
+Files and sharing	Copy kept for safety	Backup	Safety copy, Snapshot archive	Sikkerhedskopi		14	1	6	Sikkerhedskopi	Sikkerheds­kopiering	Azure Backup
+Files and sharing	Make that copy now	Back Up Now	Run backup process	Sikkerhedskopier nu		2	0	0	Sikkerhedskopier nu		
+Files and sharing	Keep the same everywhere	Sync	Harmonize data, Synchronization process	Synkroniser		5	4	4	Synkroniser	Synkroniser	datasynkronisering
+Files and sharing	Room for data	Storage	Data capacity, Disk repository	Lagringsplads		22	4	8	Lagringsplads	Lagerplads	lager
+Files and sharing	A place for files	Folder	Collection bin	Mappe		47	2	3	Mappe	Mappe	mappe
+Files and sharing	Files	Files	Documents repository, File management	Filer	Dokumentarkiv	34	5	5	Arkiver	Filer	Filer
+Files and sharing	Pictures	Photos	Image gallery assets	Fotos		171	1	11	Fotos	Fotos	Billeder
+Account and sign-in	Get into the account	Sign In	Authenticate, Log on to your account	Log ind	Autentificer	115	6	3	Log ind	Log ind	Log på
+Account and sign-in	Leave the account	Sign Out	Terminate session, Log off	Log ud	Afslut session	55	0	3	Log ud		Log af
+Account and sign-in	Make an account	Create Account	Register profile, Sign up today	Opret konto		6	0	0	Opret konto		
+Account and sign-in	The account	Account	User profile entity	Konto		65	2	13	Konto	Konto	konto
+Account and sign-in	What the person is called	Name	Full designation	Navn		195	11	1	Navn	Navn	navn
+Account and sign-in	Secret word	Password	Secret phrase, Access credential	Adgangskode	Kodeord	132	14	1	Adgangskode	Adgangskode	adgangskode
+Account and sign-in	Secret number	Passcode	Numeric secret, PIN credential	Kode		35	0	2	Kode		adgangskode
+Account and sign-in	Code sent to the person	Verification Code	One-time secret, Authentication digits	Bekræftelseskode		8	0	1	Bekræftelseskode		bekræftelseskode
+Account and sign-in	Could not remember it	Forgot Password?	Lost your credentials?	Glemt adgangskode?		12	0	0	Glemt adgangskode?		
+Account and sign-in	Change it	Change Password	Update credentials, Modify password	Skift adgangskode	Rediger adgangskode, Ændr adgangskode	11	1	0	Skift adgangskode	Skift adgangskode	
+Account and sign-in	Name used to sign in	User Name	Login identity	Brugernavn	Loginnavn	16	0	1	Brugernavn		brugernavn
+Account and sign-in	Mail address	Email	Electronic mail address, E-mail contact	E-mail	Elektronisk post	100	8	10	E-mail	Mail	mail
+Account and sign-in	Phone number	Phone Number	Telephonic contact	Telefonnummer		36	3	1	Telefonnummer	Telefonnummer	telefonnummer
+Account and sign-in	Where somebody lives	Address	Physical location details	Adresse		52	3	7	Adresse	Adresse	adresse
+Account and sign-in	Prove who you are	Verify	Validate identity	Bekræft		17	0	1	Bekræft		bekræfte
+Account and sign-in	What somebody may do	Permissions	Access entitlements, Authorization levels	Tilladelser		5	4	3	Tilladelser	Tilladelser	Tilladelser
+Account and sign-in	Who may use it	Users	Accounts population, People with access	Brugere	Personer med adgang	4	2	1	Brugere	Brugere	Brugere
+Account and sign-in	Runs the system	Administrator	Superuser, Master account	Administrator	Ejer af systemet	0	0	15			Administratorkonto
+Account and sign-in	Ask somebody to join	Invite	Extend an invitation	Inviter		18	0	6	Inviter		Inviter
+Account and sign-in	Group of people	Group	Cohort, People collection	Gruppe		39	2	14	Gruppe	Gruppe	gruppe
+Account and sign-in	People one knows	Contacts	Address entries, People directory	Kontakter		104	9	2	Kontakter	Kontakter	Kontakter
+Settings	Where things are set up	Settings	Preferences hub, Configuration	Indstillinger	Opsætning	326	37	7	Indstillinger	Indstillinger	Indstillinger
+Settings	Setting that fits nowhere else	General	Miscellaneous, Various, Other settings	Generelt	Øvrigt	79	7	4	Generelt	Generelt	Generelt
+Settings	Seldom needed settings	Advanced	Expert mode, Power user options	Avanceret		32	5	0	Avanceret	Avanceret	
+Settings	Facts about the system	About	System information overview	Om		36	2	6	Om	Om	Om
+Settings	Words and region	Language & Region	Localization preferences	Sprog & område		9	0	0	Sprog & område		
+Settings	Language	Language	Locale, Linguistic setting	Sprog		33	5	3	Sprog	Sprog	Sprog
+Settings	Light, dark, size	Appearance	Look and feel, Visual theme settings	Udseende		30	1	0	Udseende	Udseende	
+Settings	Dark colors	Dark Mode	Night appearance	Mørk tilstand		9	1	1	Mørk tilstand	Mørk tilstand	Mørk tilstand
+Settings	Messages that pop up	Notifications	Alerts center, Push messaging	Notifikationer	Varslinger	119	17	4	Notifikationer	Notifikationer	Meddelelser
+Settings	Sounds	Sounds	Audio cues, Sound preferences	Lyde		31	0	0	Lyde		
+Settings	How loud	Volume	Loudness level, Audio intensity	Lydstyrke		58	2	2	Lydstyrke	Lydstyrke	enhed
+Settings	Silence	Mute	Silence audio	Slå lyden fra	Gør tavs	67	6	3	Lydløs	Slå lyden fra	Slå mikrofon fra
+Settings	Undo silence	Unmute	Restore audio	Slå lyden til		27	2	3	Slå lyd til	Slå lyden til	Slå lyden til
+Settings	Who sees what	Privacy	Data visibility	Privatliv		48	7	8	Anonymitet	Privatliv	Beskyttelse af personlige oplysninger
+Settings	Protection	Security	Protection center	Sikkerhed		18	4	5	Sikkerhed	Sikkerhed	Sikkerhed
+Settings	Keep out	Block	Ban, Deny list	Bloker		19	1	7	Bloker	Bloker	blok
+Settings	Let in again	Unblock	Remove from deny list	Fjern blokering		10	2	1	Fjern blokering	OPHÆV BLOKERING	fjerne blokering
+Settings	Connection settings	Network	Connectivity layer	Netværk	Forbindelseslag	20	2	5	Netværk	Netværk	netværk
+Settings	Wireless network	Wi-Fi	Wireless internet	Wi-Fi	Trådløst internet	44	3	3	Wi-Fi	Wi-Fi	WiFi
+Settings	Wireless devices	Bluetooth	Wireless accessories link	Bluetooth		39	12	1	Bluetooth	Bluetooth	
+Settings	Network over phone	Cellular	Mobile broadband connectivity	Mobilnetværk		26	0	2	Mobilnetværk		mobilnetværk
+Settings	Things connected to it	Devices	Hardware endpoints, Registered units	Enheder		30	3	3	Enheder	Enheder	Enheder
+Settings	Use the microphone	Microphone	Audio input device	Mikrofon		52	5	3	Mikrofon	Mikrofon	mikrofon
+Settings	Use the camera	Camera	Visual capture device	Kamera		109	10	6	Kamera	Kamera	Kamera
+Settings	Where it is	Location	Geographic position	Placering		140	12	12	Lokalitet	Lokation	placering
+Settings	Newer version	Software Update	System upgrade, Patch management	Softwareopdatering		27	0	1	Softwareopdatering		programopdatering
+Settings	Get the newer version	Update	Upgrade now, Patch	Opdater		68	4	7	Opdater	Opdater	opdatere
+Settings	Put it on the device	Install	Deploy to device	Installer		33	4	4	Installer	Installer	installere
+Settings	Turn off and on	Restart	Reboot system, Power cycle	Genstart	Genstart systemet	21	9	1	Start igen	Genstart	genstarte
+Settings	Turn the device off	Shut Down	Power down, Terminate system	Luk ned		11	0	1	Luk ned		lukke
+Settings	Prepare for use	Set Up	Configure, Initialize, Provision	Konfigurer	Klargør system	74	7	1	Indstil	Konfigurer	konfigurere
+Settings	Change how it works	Customize	Tailor, Personalize experience	Tilpas		30	6	2	Tilpas	Tilpas	Tilpas
+Settings	Help for sight, hearing, touch	Accessibility	Ease of access features	Tilgængelighed		98	11	1	Tilgængelighed	Hjælpefunktioner	tilgængelighed
+Settings	Energy	Battery	Power reserves	Batteri		37	4	1	Batteri	Batteri	batteri
+Settings	Pay regularly	Subscription	Recurring plan	Abonnement		8	2	5	Abonnement	Abonnement	abonnement
+Settings	What it costs	Price	Cost amount	Pris		12	0	3	Pris		pris
+Settings	Money to pay with	Payment Method	Payment instrument	Betalingsmetode		12	0	1	Betalingsmetode		betalingsmetode
+Time	Day	Date	Calendar day value	Dato		101	2	2	Dato	Dato	DATO
+Time	Hour and minute	Time	Time value, Clock time	Tid		94	4	3	Tid	Tid	TID
+Time	Begins	Starts	Commencement	Starter		13	0	0	Starter		
+Time	Ends	Ends	Termination time	Slutter		15	0	0	Slutter		
+Time	How long	Duration	Time span	Varighed		65	4	3	Varighed	Varighed	varighed
+Time	How often it comes back	Repeat	Recurrence pattern	Gentag		38	2	3	Gentag	Gentag	Gentag
+Time	Never	Never	At no time	Aldrig		79	11	0	Aldrig	Aldrig	
+Time	Every day	Every Day	On a daily basis	Hver dag		21	1	0	Hver dag	Hver dag	
+Time	This day	Today	Current day	I dag		139	7	4	I dag	I dag	I dag
+Time	The day before	Yesterday	The day prior	I går		55	4	0	I går	I går	
+Time	The day after	Tomorrow	Following day	I morgen		34	2	0	I morgen	I morgen	
+Time	Something to remember	Reminder	Memory nudge	Påmindelse		21	0	2	Påmindelse		påmindelse
+Time	Plan for time	Schedule	Time plan configuration	Tidsplan		30	6	9	Tidsplan	Tidsplan	planlægge
+Time	Wake up or warn	Alarm	Alert time	Alarm		48	4	1	Alarm	Alarm	
+Sound, video and calls	Start playing	Play	Begin playback	Afspil		254	4	3	Afspil	Afspil	Afspil
+Sound, video and calls	Stop for a while	Pause	Suspend playback	Pause		140	7	1	Pause	Sæt på pause	Afbryd midlertidigt
+Sound, video and calls	Go on	Resume	Continue playback	Genoptag		55	4	3	Genoptag	Genoptag	CV
+Sound, video and calls	Catch sound or video	Record	Capture audio	Optag		25	0	10	Optag		post
+Sound, video and calls	Ring somebody	Call	Initiate call, Dial contact	Ring op	Foretag opkald	92	4	11	Ring til	Ring op	Opkald
+Sound, video and calls	Finish the call	End Call	Terminate call, Hang up now	Afslut opkald	Afbryd opkald	14	0	2	Slut opkald		Afslut opkald
+Sound, video and calls	Take the call	Answer	Pick up call	Besvar		9	1	2	Svar	Besvar	besvar
+Sound, video and calls	Calls that were not taken	Missed Calls	Unanswered calls log	Ubesvarede opkald		1	1	0	Ubesvarede opkald	Ubesvarede opkald	
+Sound, video and calls	Message left by voice	Voicemail	Voice recording inbox	Telefonsvarer		21	3	5	Telefonsvarer	Telefonsvarer	talebesked
+Sound, video and calls	Put aside	Hold	Park call	Sæt på hold		16	0	7	Udsæt		fastfrysning
+Sound, video and calls	Where the sound comes out	Speaker	Audio output device	Højttaler		46	1	3	Højttaler	Højttaler	højttaler
+Sound, video and calls	Texts on video	Subtitles	On-screen text	Undertekster		8	0	0	Undertekster		
+Everyday nouns	Written thing	Message	Communication item	Besked		113	1	9	Besked	Besked	meddelelse
+Everyday nouns	Written for oneself	Notes	Memo entries, Annotations	Noter		73	3	2	Noter	Noter	Noter
+Everyday nouns	Words about it	Description	Explanatory text	Beskrivelse		71	4	0	Beskrivelse	Beskrivelse	
+Everyday nouns	Its heading	Title	Headline label	Titel		130	3	3	Titel	Titel	Titel
+Everyday nouns	What kind	Type	Classification, Kind of entity	Type		88	5	5	Type	Type	VÆRDITYPE
+Everyday nouns	Its condition	Status	Current condition, State overview	Status		51	3	10	Status	Status	betalingsstatus
+Everyday nouns	How many	Count	Quantity total	Antal		19	0	1	antal		TÆL
+Everyday nouns	Words to find it by	Tags	Label metadata	Tags		36	1	2	Tags	Tags	Kategorier
+Everyday nouns	A set of rows	List	Enumeration	Liste		55	0	7	Liste		liste
+Everyday nouns	Calendar	Calendar	Date planner	Kalender		82	9	10	Kalender	Kalender	Kalender
+Everyday nouns	The start page	Home	Main dashboard area, Landing view	Hjem		203	12	17	Hjem	Hjem	Startside
+Everyday nouns	Overview of state	Overview	Bird's-eye view, At a glance	Oversigt		1	1	1	Oversigt	Oversigt	Oversigt
+Everyday nouns	Record of events	Log	Event journal	Log		17	1	3	Log		logge
+Everyday nouns	Shared line	Link	Hyperlink reference	Link		34	2	12	Link	Sammenflet	sammenkæde

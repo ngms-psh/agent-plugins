@@ -22,7 +22,7 @@ Paths to `scripts/` and `references/` are in this skill's own folder.
 2. **Say what each one does**, in one plain sentence, before you think of a word. "Delete" destroys a thing. "Remove" takes it out of here, and it still exists.
 3. **Find the word**, in this order, and stop at the first that answers:
    1. The project's own words in `docs/ui-terms.md`.
-   2. [references/terms.tsv](references/terms.tsv): about 200 meanings with the word to use and the words to avoid. Search it by meaning.
+   2. [references/terms.tsv](references/terms.tsv): about 200 meanings with the word to use and the words to avoid, in English and Danish. Search it by meaning.
    3. The lookup, for everything else. Give it two or three candidates in one run:
 
       ```sh
@@ -38,7 +38,7 @@ Paths to `scripts/` and `references/` are in this skill's own folder.
    - Call a service or a technology by its own name: Gmail, GitHub Issues, Wi-Fi, SIP.
    - For a thing that the sources do not know, build the label like the nearest one they have: "Leak Sensor" gives "Rain Sensor".
    - Never guess in silence. A label without a source is reported as **not found**.
-5. **Read every screen as a whole** against the rules below. Write messages by [references/messages.md](references/messages.md).
+5. **Read every screen as a whole** against the rules below. Write messages by [references/messages.md](references/messages.md). For a UI in Danish, read [references/danish.md](references/danish.md) too.
 6. **Report** in a short table: before, after, and which sources use it. New texts have no "before". Put the ones that were not found last.
 
 ## Rules for labels

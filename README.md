@@ -56,7 +56,7 @@ python3 skills/ui-terminology/scripts/check.py path/to/page.html
 
 ## More
 
-- [data](data/README.md): where the texts come from, who owns them, and how to update them once a year
+- [data](data/README.md): where the texts come from, who owns them, and how to update them
 - Tests: `python3 -m unittest discover tests`
 
 ## Thanks

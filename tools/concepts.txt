@@ -37,6 +37,7 @@ Nothing chosen|None|No selection made, N/A
 No value yet|Not Set|Unconfigured, Empty value
 Works, has contact|Connected|Connection established, Link active
 No contact|Not Connected|Disconnected state, No link
+End the contact|Disconnect|Sever connection, Unlink now
 No network|Offline|Network unavailable state
 Trying to get contact|Connecting…|Establishing connection
 Fetching content|Loading…|Fetching data, Please hold on
