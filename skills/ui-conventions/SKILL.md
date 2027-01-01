@@ -32,13 +32,25 @@ List the tasks as the person would say them, with how often and how much depends
 
 Ask the user when you do not know the tasks. Do not derive them from the tables or the API.
 
-### 3. Where do known systems put it?
+### 3. What does each thing affect?
+
+Before you propose a place, write for each setting what it affects **and what it does not**. Read it in the code or the documentation, never from its name:
+
+| Setting | Affects | Does not affect |
+| --- | --- | --- |
+| Quiet hours | the doorbell's chime | alerts on the phone, other sounds |
+
+Its home is **the narrowest place that covers everything it affects**. A group is a promise: a row under "Notifications" is read as true for all notifications. Quiet hours that silence only the doorbell stand with the doorbell, however much the name sounds like "Notifications".
+
+The table also shows when the name is wrong. If people must guess what a setting covers, let the place or the label tell them.
+
+### 4. Where do known systems put it?
 
 For each task, find two or three systems the person already uses that have the same task, and write down where it is there: the path, and what it stands next to. Use the phone's own Settings first, then well-known apps of the same kind. Look it up in their help pages or documentation. Say so when you rely on memory.
 
 [references/placement.md](references/placement.md) has common things and their usual place.
 
-### 4. Make the structure as plain text
+### 5. Make the structure as plain text
 
 Write the menu as an indented list with names only, before any design:
 
@@ -52,7 +64,7 @@ Write the menu as an indented list with names only, before any design:
 - **A page of settings holds only settings.** Errors and other messages are shown as [references/behaviour.md](references/behaviour.md) says under "Errors".
 - **A row explains itself.** Somebody who sees it for the first time knows what it is and why it is there. A lone name or number needs a label, or it is in the wrong place. A phone number for alerts belongs under "Notifications", not under the person who has it.
 
-### 5. Test the structure
+### 6. Test the structure
 
 Take the tasks from step 2 and find each one in the plain list, using the names alone. Write the tasks **without the words in the menu**: "You have a new phone number", not "Change phone number".
 
@@ -60,9 +72,13 @@ A fresh agent that has not seen the reasoning can do a rough test: give it only 
 
 Done when every task is found at the first try, or the exception is explained to the user.
 
-### 6. Show it
+### 7. Show it
+
+**"It stays where it is" is a valid result.** A move needs evidence that people look elsewhere: a failed task in step 6, a known system that has it there, or the user's own words. That another group also sounds right is not evidence.
 
 Show "Now" beside "Proposal", in one and the same state. For each thing that moves, say in one line which known system has it there. Defend only what **differs** from known systems: a departure needs a reason the person would agree with.
+
+When the user says that a place is wrong, go back to step 3 and check what the thing affects. Do not offer the next group that sounds right.
 
 Keep to small changes, unless the user asked for a fresh start.
 
@@ -82,5 +98,6 @@ Follow [references/behaviour.md](references/behaviour.md) for forms, switches, s
 - The same thing can be changed in two places.
 - A page repeats in one box what another box says.
 - The most important thing on the page is not at the top.
+- A setting stands in a group that is wider than what it affects.
 - A group has one row, or a name that could hold anything.
 - Something rarely used takes the most space.
