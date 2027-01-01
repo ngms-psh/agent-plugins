@@ -2,6 +2,8 @@
 
 Skills that make the work of AI agents fit the people it is for.
 
+Work in progress: skills, words and rules still change often.
+
 ## Install
 
 In the folder of your project:
@@ -58,6 +60,10 @@ python3 skills/ui-terminology/scripts/check.py path/to/page.html
 
 - [data](data/README.md): where the texts come from, who owns them, and how to update them
 - Tests: `python3 -m unittest discover tests`
+
+## License
+
+[MIT](LICENSE) for the skills, scripts and word list. It does not cover the texts from Apple, Google and Microsoft in `data`. They belong to their owners, on the terms in [data](data/README.md).
 
 ## Thanks
 
