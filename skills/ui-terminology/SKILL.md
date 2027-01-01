@@ -19,7 +19,7 @@ Paths to `scripts/` and `references/` are in this skill's own folder.
    python3 scripts/check.py <files or folders>     # add --danish for a Danish UI
    ```
 
-2. **Say what each one does**, in one plain sentence, before you think of a word. "Delete" destroys a thing. "Remove" takes it out of here, and it still exists.
+2. **Say what each one does**, in one plain sentence, before you think of a word. "Delete" destroys a thing. "Remove" takes it out of here, and it still exists. If another control on the same page, or in the bar above it, already does that, the answer is to remove the text and not to rename it.
 3. **Find the word**, in this order, and stop at the first that answers:
    1. The project's own words in `docs/ui-terms.md`.
    2. [references/terms.tsv](references/terms.tsv): about 200 meanings with the word to use and the words to avoid, in English and Danish. Search it by meaning.

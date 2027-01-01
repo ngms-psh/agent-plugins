@@ -1,5 +1,15 @@
 # Behaviour people expect
 
+## Getting back
+
+- **One way back per page, at the top left.** It goes one step back, never to the start. The phone's or the browser's own Back does the same.
+- No "Back", "Back to the list" or "Close" among the page's own buttons. Those buttons do something **to the thing** on the page, such as Share and Delete. Back does not.
+- A page where something is edited has Cancel and Save. Cancel is then the way out, so that page has no Back as well.
+- A pop-up or a sheet has one way to close it: "Cancel" when there is something to choose, otherwise "Done" or "OK".
+- When a way back is added for all pages at once, remove the ones the pages already had.
+
+[Apple](https://developer.apple.com/design/human-interface-guidelines/toolbars), [Google](https://developer.android.com/guide/navigation/principles) and [Microsoft](https://learn.microsoft.com/en-us/windows/apps/develop/ui/navigation/navigation-history-and-backwards-navigation) all have it at the top.
+
 ## Forms and saving
 
 - Use **Save** when several fields belong together or a half-finished value does harm: an address, a login, a connection. Use **no button** when each choice stands alone: a switch, a volume, a theme. Do not mix the two in one group.
@@ -63,4 +73,3 @@ This is what the systems do: [Apple](https://developer.apple.com/design/human-in
 ## Touch
 
 - At least 44 by 44 points for everything that can be tapped ([Apple](https://developer.apple.com/design/human-interface-guidelines/accessibility)).
-- Back is at the top left and goes one step back, never to the start.

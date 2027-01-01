@@ -1,6 +1,6 @@
 ---
 name: ui-conventions
-description: Decides where things belong in a user interface and how they behave, from what the person is trying to do and how well-known systems solve it. Use before designing or changing a menu, navigation, settings page, form or screen, when something new needs a place, and when people cannot find something or a page has grown messy.
+description: Decides where things belong in a user interface and how they behave, from what the person is trying to do and how well-known systems solve it. Use before designing or changing a menu, navigation, settings page, form or screen, also when the change is small, when something new needs a place, and when people cannot find something or a page has grown messy.
 ---
 
 # UI conventions
@@ -72,7 +72,21 @@ A fresh agent that has not seen the reasoning can do a rough test: give it only 
 
 Done when every task is found at the first try, or the exception is explained to the user.
 
-### 7. Show it
+### 7. Look at each finished page
+
+Do this for every page you build **or change, also when the change is small**, such as a new word or a row removed. Open the page as it is shown, with what the frame around it adds: top bar, tabs, menu. The source of one page does not show that. List every control and what it does:
+
+| Control | Does |
+| --- | --- |
+| ‹ Back, in the top bar | goes to the list |
+| Share | shares the photo |
+| Back to list, under Share | goes to the list |
+
+- **Two controls that do the same: remove one.** Keep the one that is where known systems have it. Here the lower one goes.
+- **A strange word can be a sign that the control should not be there.** Ask whether it is needed before you give it a better name.
+- Every control left belongs to the task of the page.
+
+### 8. Show it
 
 **"It stays where it is" is a valid result.** A move needs evidence that people look elsewhere: a failed task in step 6, a known system that has it there, or the user's own words. That another group also sounds right is not evidence.
 
@@ -84,8 +98,9 @@ Keep to small changes, unless the user asked for a fresh start.
 
 ## Behaviour people expect
 
-Follow [references/behaviour.md](references/behaviour.md) for forms, switches, saving, passwords and deleting. In short:
+Follow [references/behaviour.md](references/behaviour.md) for the way back, forms, errors, switches, saving, passwords and deleting. In short:
 
+- **One way back**, at the top left, and never another one among the page's buttons.
 - **Save** is grey until every required field is valid and something has changed. Then it is clearly active.
 - **A switch** works at once and has no Save.
 - **A main switch that is off** makes everything under it grey.
@@ -96,6 +111,7 @@ Follow [references/behaviour.md](references/behaviour.md) for forms, switches, s
 
 - The menu has the same names as the tables or the modules.
 - The same thing can be changed in two places.
+- Two buttons on a page do the same, such as two ways back.
 - A page repeats in one box what another box says.
 - The most important thing on the page is not at the top.
 - A setting stands in a group that is wider than what it affects.
