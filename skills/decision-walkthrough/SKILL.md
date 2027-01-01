@@ -1,6 +1,6 @@
 ---
 name: decision-walkthrough
-description: Takes the user through open decisions one at a time, each with what is already agreed, exactly what every option contains, and a recommendation. Use whenever you need the user to choose, approve or confirm something, when several points are open, or before you ask a question with options.
+description: Takes the user through open decisions one at a time, each with what is already agreed, exactly what every option contains, and a recommendation. Use whenever you need the user to choose, approve or confirm something, when several points are open, before you ask a question with options, or before you show a table that compares options.
 ---
 
 # Decision walkthrough
@@ -45,9 +45,16 @@ Explain how it works today before you propose a change to it. Use the real names
 - Answered with a question or a doubt: answer that first, then ask again, adjusted.
 - Write the decision down where the project keeps such things, with the date.
 
+## Tables that compare
+
+- **One table with everything in it,** however wide. The reader can scroll sideways, but cannot compare across two tables. Never split it to make it fit a phone.
+- **What is compared stands in the columns,** and the situations or amounts stand in the rows. Keep that layout every time the table is shown again, with the same order and the same names. New options become new columns.
+- **When the user corrects a table,** change only what they pointed out. Before sending, hold it against the last table and against everything they have said about it, so an earlier mistake does not come back.
+- Write above the table what the numbers are, and their unit.
+
 ## Written for a phone
 
-- The outcome or the question first. Short paragraphs and lists. Tables of two or three narrow columns at most.
+- The outcome or the question first. Short paragraphs and lists.
 - Anything to be copied stands alone in its own code block, on one line.
 - Say what the user must do, and where.
 - Report the truth: what was tested, what was not, and what you guess.
