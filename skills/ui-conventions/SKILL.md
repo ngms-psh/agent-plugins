@@ -52,6 +52,9 @@ Before you propose a place, write for each setting what it affects **and what it
 
 Its home is **the narrowest place that covers everything it affects**. A group is a promise: a row under "Notifications" is read as true for all notifications. Quiet hours that silence only the doorbell stand with the doorbell, however much the name sounds like "Notifications".
 
+- **What uses a thing is not part of it.** Three shops that take the same payment card each have their own page. The page for the card holds only the card.
+- **If the right place does not exist, create it.** Never borrow a page because it is already there.
+
 The table also shows when the name is wrong. If people must guess what a setting covers, let the place or the label tell them.
 
 ### 4. Where do known systems put it?
@@ -73,6 +76,8 @@ Write the menu as an indented list with names only, before any design:
 - **A row that opens a page does not also have that page's fields further down.** The password for Wi-Fi is found behind "Wi-Fi", not under the whole list.
 - **A page of settings holds only settings.** Errors and other messages are shown as [references/behaviour.md](references/behaviour.md) says under "Errors".
 - **A row explains itself.** Somebody who sees it for the first time knows what it is and why it is there. A lone name or number needs a label, or it is in the wrong place. A phone number for alerts belongs under "Notifications", not under the person who has it.
+
+**Then imagine ten more of the same kind**: ten more services, devices or users, each with its own settings. If a page would turn into a long mix of unrelated things, choose another structure now, while it is cheap. Plan the place for all of them, but build only what is needed today.
 
 ### 6. Test the structure
 
@@ -100,6 +105,8 @@ Do this for every page you build **or change, also when the change is small**, s
 
 **"It stays where it is" is a valid result.** A move needs evidence that people look elsewhere: a failed task in step 6, a known system that has it there, or the user's own words. That another group also sounds right is not evidence.
 
+With every picture or proposal, write one line for each thing that is new or moved: what it affects, why it stands there, and what happens to the page when ten more come. If you cannot write that line, you skipped step 3 or 5, so go back before you show anything.
+
 Show "Now" beside "Proposal", in one and the same state. For each thing that moves, say in one line which known system has it there. Defend only what **differs** from known systems: a departure needs a reason the person would agree with.
 
 When the user says that a place is wrong, go back to step 3 and check what the thing affects. Do not offer the next group that sounds right.
@@ -124,6 +131,7 @@ Follow [references/behaviour.md](references/behaviour.md) for the way back, form
 - Two buttons on a page do the same, such as two ways back.
 - A page repeats in one box what another box says.
 - The most important thing on the page is not at the top.
+- A page holds settings for other things that only happen to use it.
 - A setting stands in a group that is wider than what it affects.
 - A group has one row, or a name that could hold anything.
 - Something rarely used takes the most space.
