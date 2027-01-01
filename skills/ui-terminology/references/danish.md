@@ -14,6 +14,12 @@ The column `danish` in [terms.tsv](terms.tsv) is the word to use. The last three
 - English words that Danes use are fine when the sources use them, or the user prefers them: "Link", "Upload", "Wi-Fi". Do not invent a Danish word for them.
 - "Til" and "Fra" are the states of a setting. "Tændt" and "Slukket" are for things that have power, such as a lamp or a server.
 
+## Numbers and units
+
+- **After "hver" the unit is singular**, whatever the number: "hver 24. time", "hver 2. dag", never "hver 24 timer". The number has a full stop.
+- **A field for a number with its unit inside** has no room for that full stop: the label is "Hent forbrug hver", and the field holds "24" and "time".
+- **Anywhere else, a unit beside a field** that takes both 1 and more is written "dag(e)" or "time(r)", so that nothing changes while somebody types. Text that is made when the page loads follows the number: "1 dag", "2 dage".
+
 ## Messages
 
 | Situation | Write | Not |
