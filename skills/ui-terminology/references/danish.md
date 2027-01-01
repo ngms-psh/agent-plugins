@@ -13,7 +13,7 @@ The column `danish` in [terms.tsv](terms.tsv) is the word to use. The last three
 - **Say "du"**, never "De". Leave it out where you can.
 - English words that Danes use are fine when the sources use them, or the user prefers them: "Link", "Upload", "Wi-Fi". Do not invent a Danish word for them.
 - **After "hver" the unit is singular, and the number has a full stop**: "Hver 24. time", "Hver 2. uge", "Hvert 15. minut". Never "Hver 24 timer" or "Hver 24 time(r)". With one, leave the number out: "Hver dag". Apple writes it this way everywhere. In a field the full stop stands right after the number.
-- **No bracket for the plural.** Without "hver", the unit follows the number: "1 dag", "7 dage", never "7 dag(e)".
+- **Without "hver", the unit follows the number**: "1 dag", "7 dage". Only beside or inside a field that somebody types in is it "dag(e)" or "time(r)", so that nothing changes while they type.
 - "Til" and "Fra" are the states of a setting. "Tændt" and "Slukket" are for things that have power, such as a lamp or a server.
 
 ## Messages
