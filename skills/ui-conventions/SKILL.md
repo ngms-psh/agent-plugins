@@ -63,8 +63,9 @@ For each task, find two or three systems the person already uses that have the s
 
 [references/placement.md](references/placement.md) has common things and their usual place.
 
-**Before the first drawing, show the user real examples:** two to four pictures of the same kind of page or field in known systems, and the well-used component for it, such as the one in Apple's, Google's or Microsoft's design system. Give each a link, and one line on what you would take from it. Look at which kind of component they chose, not only where it stands: a table, a list, a stepper, a number field with its unit. Draw your own after that, built on what the examples share.
+**Before the first drawing, show the user real examples:** two to four pictures of the same kind of page or field in known systems, and the well-used component for it, such as the one in Apple's, Google's or Microsoft's design system. Give each a link, and one line on what you would take from it. Look at which kind of component they chose, not only where it stands: a table, a list, a stepper, a number field with its unit. Draw the page after that, built on what the examples share.
 
+- Use an existing, well-used component, from the library the project has or from a known one. Write your own only when none fits, and say why. A new library is the user's choice: say what it costs in size, build steps, security and upkeep.
 - Three variants you made up are not a comparison. They only show what you could think of.
 - When you cannot get a picture, give the link, say what the page shows, and say that you have not seen it.
 
